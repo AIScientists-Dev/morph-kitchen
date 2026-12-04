@@ -1,0 +1,7101 @@
+{
+ "name": "Morph Kitchen food pieces",
+ "by": "MorphMind",
+ "count": 115,
+ "units": "sizes in millimetres; models in metres, y up, resting on y = 0",
+ "categories": [
+  "meat",
+  "seafood",
+  "egg & tofu",
+  "vegetable",
+  "leafy",
+  "mushroom",
+  "aromatic & spice",
+  "nut, bean & fruit",
+  "staple",
+  "other"
+ ],
+ "pieces": [
+  {
+   "name": "bacon",
+   "zh": "培根",
+   "en": "bacon",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mslice",
+     "size_mm": [
+      70.5,
+      8.4,
+      47.3
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 1,
+     "cut": "mslice",
+     "size_mm": [
+      68.9,
+      10.4,
+      46.5
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 2,
+     "cut": "dice",
+     "size_mm": [
+      22.3,
+      23.4,
+      23.3
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      22.8,
+      22.7,
+      23.1
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/bacon.glb",
+    "raw": "pieces/bacon.raw.webp",
+    "cooked": "pieces/bacon.cooked.webp",
+    "preview": "previews/bacon.webp"
+   },
+   "bytes": 40728
+  },
+  {
+   "name": "beef",
+   "zh": "牛肉",
+   "en": "beef",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      29.8,
+      22.8,
+      24.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      25.1,
+      19.5,
+      22.8
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mslice",
+     "size_mm": [
+      50.7,
+      6.6,
+      37.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      52.3,
+      7.7,
+      37.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 4,
+     "cut": "mslice",
+     "size_mm": [
+      53.0,
+      4.5,
+      38.7
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      28.6,
+      4.5,
+      11.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "shred",
+     "size_mm": [
+      30.4,
+      4.5,
+      11.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      16.5,
+      14.5,
+      16.1
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 8,
+     "cut": "mince",
+     "size_mm": [
+      16.5,
+      11.8,
+      13.8
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/beef.glb",
+    "raw": "pieces/beef.raw.webp",
+    "cooked": "pieces/beef.cooked.webp",
+    "preview": "previews/beef.webp"
+   },
+   "bytes": 108066
+  },
+  {
+   "name": "beef_brisket",
+   "zh": "牛腩",
+   "en": "beef brisket",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      35.8,
+      27.3,
+      28.8
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      30.2,
+      23.5,
+      27.4
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      34.5,
+      27.3,
+      32.9
+     ],
+     "triangles": 332
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      62.7,
+      9.3,
+      45.1
+     ],
+     "triangles": 216
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/beef_brisket.glb",
+    "raw": "pieces/beef_brisket.raw.webp",
+    "cooked": "pieces/beef_brisket.cooked.webp",
+    "preview": "previews/beef_brisket.webp"
+   },
+   "bytes": 70030
+  },
+  {
+   "name": "chicken",
+   "zh": "鸡肉",
+   "en": "chicken",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      25.8,
+      19.8,
+      20.8
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      21.8,
+      16.9,
+      19.8
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mslice",
+     "size_mm": [
+      43.9,
+      5.7,
+      32.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      45.3,
+      6.7,
+      32.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 4,
+     "cut": "mslice",
+     "size_mm": [
+      45.9,
+      3.9,
+      33.5
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      24.6,
+      3.8,
+      9.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "shred",
+     "size_mm": [
+      26.3,
+      3.9,
+      8.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      14.3,
+      12.6,
+      14.0
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 8,
+     "cut": "mince",
+     "size_mm": [
+      14.3,
+      10.2,
+      12.0
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/chicken.glb",
+    "raw": "pieces/chicken.raw.webp",
+    "cooked": "pieces/chicken.cooked.webp",
+    "preview": "previews/chicken.webp"
+   },
+   "bytes": 119116
+  },
+  {
+   "name": "chicken-wing",
+   "zh": "鸡翅/鸡腿",
+   "en": "chicken wing or drumstick",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "wing",
+     "size_mm": [
+      70.4,
+      15.3,
+      38.6
+     ],
+     "triangles": 360
+    },
+    {
+     "variant": 1,
+     "cut": "drumstick",
+     "size_mm": [
+      83.7,
+      35.9,
+      37.7
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 2,
+     "cut": "wing",
+     "size_mm": [
+      70.0,
+      15.3,
+      32.5
+     ],
+     "triangles": 360
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/chicken-wing.glb",
+    "raw": "pieces/chicken-wing.raw.webp",
+    "cooked": "pieces/chicken-wing.cooked.webp",
+    "preview": "previews/chicken-wing.webp"
+   },
+   "bytes": 39974
+  },
+  {
+   "name": "chicken_bone_in",
+   "zh": "带骨鸡块",
+   "en": "chicken piece on the bone",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      39.7,
+      30.4,
+      32.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      33.5,
+      26.1,
+      30.4
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      38.4,
+      30.4,
+      36.5
+     ],
+     "triangles": 332
+    },
+    {
+     "variant": 3,
+     "cut": "mchunk",
+     "size_mm": [
+      33.3,
+      32.6,
+      34.8
+     ],
+     "triangles": 362
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/chicken_bone_in.glb",
+    "raw": "pieces/chicken_bone_in.raw.webp",
+    "cooked": "pieces/chicken_bone_in.cooked.webp",
+    "preview": "previews/chicken_bone_in.webp"
+   },
+   "bytes": 85178
+  },
+  {
+   "name": "chinese_sausage",
+   "zh": "腊肠",
+   "en": "Chinese sausage",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:oval",
+     "size_mm": [
+      29.8,
+      5.2,
+      19.5
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:oval",
+     "size_mm": [
+      29.8,
+      4.2,
+      19.4
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "slice:oval",
+     "size_mm": [
+      29.8,
+      5.3,
+      19.4
+     ],
+     "triangles": 128
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/chinese_sausage.glb",
+    "raw": "pieces/chinese_sausage.raw.webp",
+    "cooked": "pieces/chinese_sausage.cooked.webp",
+    "preview": "previews/chinese_sausage.webp"
+   },
+   "bytes": 21698
+  },
+  {
+   "name": "cured_pork",
+   "zh": "咸肉",
+   "en": "cured pork",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mslice",
+     "size_mm": [
+      52.8,
+      7.0,
+      35.5
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 1,
+     "cut": "mslice",
+     "size_mm": [
+      51.7,
+      8.5,
+      34.9
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 2,
+     "cut": "dice",
+     "size_mm": [
+      16.7,
+      17.5,
+      17.5
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      17.1,
+      17.0,
+      17.3
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/cured_pork.glb",
+    "raw": "pieces/cured_pork.raw.webp",
+    "cooked": "pieces/cured_pork.cooked.webp",
+    "preview": "previews/cured_pork.webp"
+   },
+   "bytes": 40552
+  },
+  {
+   "name": "duck",
+   "zh": "鸭肉",
+   "en": "duck",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      39.7,
+      30.4,
+      32.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      33.5,
+      26.1,
+      30.4
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      38.4,
+      30.4,
+      36.5
+     ],
+     "triangles": 332
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      69.7,
+      10.3,
+      50.1
+     ],
+     "triangles": 216
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/duck.glb",
+    "raw": "pieces/duck.raw.webp",
+    "cooked": "pieces/duck.cooked.webp",
+    "preview": "previews/duck.webp"
+   },
+   "bytes": 71992
+  },
+  {
+   "name": "fatty_beef",
+   "zh": "肥牛片",
+   "en": "fatty beef slice",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mslice",
+     "size_mm": [
+      74.0,
+      8.6,
+      49.7
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 1,
+     "cut": "mslice",
+     "size_mm": [
+      72.4,
+      10.6,
+      48.9
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 2,
+     "cut": "mslice",
+     "size_mm": [
+      71.0,
+      7.6,
+      52.6
+     ],
+     "triangles": 216
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/fatty_beef.glb",
+    "raw": "pieces/fatty_beef.raw.webp",
+    "cooked": "pieces/fatty_beef.cooked.webp",
+    "preview": "previews/fatty_beef.webp"
+   },
+   "bytes": 37260
+  },
+  {
+   "name": "ham",
+   "zh": "火腿",
+   "en": "ham",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:round",
+     "size_mm": [
+      34.0,
+      5.3,
+      34.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:round",
+     "size_mm": [
+      34.0,
+      3.6,
+      34.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "dice",
+     "size_mm": [
+      17.3,
+      19.7,
+      19.1
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      17.8,
+      19.1,
+      18.9
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      39.4,
+      5.9,
+      13.5
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      33.0,
+      5.9,
+      13.5
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/ham.glb",
+    "raw": "pieces/ham.raw.webp",
+    "cooked": "pieces/ham.cooked.webp",
+    "preview": "previews/ham.webp"
+   },
+   "bytes": 31314
+  },
+  {
+   "name": "lamb",
+   "zh": "羊肉",
+   "en": "lamb",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      31.8,
+      24.3,
+      25.6
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      26.8,
+      20.8,
+      24.3
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mslice",
+     "size_mm": [
+      54.1,
+      7.0,
+      40.1
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      55.8,
+      8.2,
+      40.1
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 4,
+     "cut": "dice",
+     "size_mm": [
+      19.0,
+      17.6,
+      16.9
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/lamb.glb",
+    "raw": "pieces/lamb.raw.webp",
+    "cooked": "pieces/lamb.cooked.webp",
+    "preview": "previews/lamb.webp"
+   },
+   "bytes": 68280
+  },
+  {
+   "name": "lamb_chop",
+   "zh": "羊排",
+   "en": "lamb chop",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      49.7,
+      38.0,
+      40.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      41.9,
+      32.6,
+      38.0
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      47.9,
+      37.9,
+      45.7
+     ],
+     "triangles": 332
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/lamb_chop.glb",
+    "raw": "pieces/lamb_chop.raw.webp",
+    "cooked": "pieces/lamb_chop.cooked.webp",
+    "preview": "previews/lamb_chop.webp"
+   },
+   "bytes": 59052
+  },
+  {
+   "name": "luncheon_meat",
+   "zh": "午餐肉",
+   "en": "luncheon meat",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:irreg",
+     "size_mm": [
+      40.0,
+      7.6,
+      43.3
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:irreg",
+     "size_mm": [
+      40.0,
+      5.8,
+      42.9
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "dice",
+     "size_mm": [
+      20.4,
+      23.2,
+      22.5
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      20.9,
+      22.5,
+      22.2
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/luncheon_meat.glb",
+    "raw": "pieces/luncheon_meat.raw.webp",
+    "cooked": "pieces/luncheon_meat.cooked.webp",
+    "preview": "previews/luncheon_meat.webp"
+   },
+   "bytes": 22058
+  },
+  {
+   "name": "meatball",
+   "zh": "肉丸",
+   "en": "meatball",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.10.10",
+     "size_mm": [
+      28.7,
+      29.7,
+      30.3
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.10.9",
+     "size_mm": [
+      28.8,
+      27.1,
+      29.9
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:10.9.10",
+     "size_mm": [
+      28.8,
+      30.0,
+      27.2
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/meatball.glb",
+    "raw": "pieces/meatball.raw.webp",
+    "cooked": "pieces/meatball.cooked.webp",
+    "preview": "previews/meatball.webp"
+   },
+   "bytes": 12624
+  },
+  {
+   "name": "pork",
+   "zh": "猪肉",
+   "en": "pork",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      29.8,
+      22.8,
+      24.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      25.1,
+      19.5,
+      22.8
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mslice",
+     "size_mm": [
+      50.7,
+      6.6,
+      37.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      52.3,
+      7.7,
+      37.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 4,
+     "cut": "mslice",
+     "size_mm": [
+      53.0,
+      4.5,
+      38.7
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      28.6,
+      4.5,
+      11.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "shred",
+     "size_mm": [
+      30.4,
+      4.5,
+      11.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      16.5,
+      14.5,
+      16.1
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 8,
+     "cut": "mince",
+     "size_mm": [
+      16.5,
+      11.8,
+      13.8
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pork.glb",
+    "raw": "pieces/pork.raw.webp",
+    "cooked": "pieces/pork.cooked.webp",
+    "preview": "previews/pork.webp"
+   },
+   "bytes": 117470
+  },
+  {
+   "name": "pork_belly",
+   "zh": "五花肉",
+   "en": "pork belly",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      29.8,
+      22.8,
+      24.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      25.1,
+      19.5,
+      22.8
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      28.8,
+      22.8,
+      27.4
+     ],
+     "triangles": 332
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      52.3,
+      7.7,
+      37.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 4,
+     "cut": "mslice",
+     "size_mm": [
+      53.0,
+      4.5,
+      38.7
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 5,
+     "cut": "dice",
+     "size_mm": [
+      15.4,
+      16.9,
+      16.2
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 6,
+     "cut": "shred",
+     "size_mm": [
+      30.4,
+      4.5,
+      11.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 7,
+     "cut": "shred",
+     "size_mm": [
+      31.4,
+      4.5,
+      7.9
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pork_belly.glb",
+    "raw": "pieces/pork_belly.raw.webp",
+    "cooked": "pieces/pork_belly.cooked.webp",
+    "preview": "previews/pork_belly.webp"
+   },
+   "bytes": 131318
+  },
+  {
+   "name": "pork_lean",
+   "zh": "里脊肉",
+   "en": "pork tenderloin",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      29.8,
+      22.8,
+      24.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      25.1,
+      19.5,
+      22.8
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mslice",
+     "size_mm": [
+      50.7,
+      6.6,
+      37.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      52.3,
+      7.7,
+      37.6
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 4,
+     "cut": "mslice",
+     "size_mm": [
+      53.0,
+      4.5,
+      38.7
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      28.6,
+      4.5,
+      11.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "shred",
+     "size_mm": [
+      30.4,
+      4.5,
+      11.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      16.5,
+      14.5,
+      16.1
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 8,
+     "cut": "mince",
+     "size_mm": [
+      16.5,
+      11.8,
+      13.8
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pork_lean.glb",
+    "raw": "pieces/pork_lean.raw.webp",
+    "cooked": "pieces/pork_lean.cooked.webp",
+    "preview": "previews/pork_lean.webp"
+   },
+   "bytes": 115690
+  },
+  {
+   "name": "pork_ribs",
+   "zh": "排骨",
+   "en": "pork rib",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      39.7,
+      30.4,
+      32.0
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      33.5,
+      26.1,
+      30.4
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      38.4,
+      30.4,
+      36.5
+     ],
+     "triangles": 332
+    },
+    {
+     "variant": 3,
+     "cut": "mchunk",
+     "size_mm": [
+      33.3,
+      32.6,
+      34.8
+     ],
+     "triangles": 362
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pork_ribs.glb",
+    "raw": "pieces/pork_ribs.raw.webp",
+    "cooked": "pieces/pork_ribs.cooked.webp",
+    "preview": "previews/pork_ribs.webp"
+   },
+   "bytes": 82746
+  },
+  {
+   "name": "pork_trotter",
+   "zh": "猪蹄",
+   "en": "pork trotter",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      41.7,
+      31.9,
+      33.6
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      35.2,
+      27.4,
+      31.9
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      40.3,
+      31.9,
+      38.4
+     ],
+     "triangles": 332
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pork_trotter.glb",
+    "raw": "pieces/pork_trotter.raw.webp",
+    "cooked": "pieces/pork_trotter.cooked.webp",
+    "preview": "previews/pork_trotter.webp"
+   },
+   "bytes": 55666
+  },
+  {
+   "name": "sausage",
+   "zh": "香肠",
+   "en": "sausage",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:oval",
+     "size_mm": [
+      32.2,
+      7.1,
+      21.1
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:oval",
+     "size_mm": [
+      32.2,
+      6.1,
+      21.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      31.1,
+      20.8,
+      21.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      13.6,
+      14.6,
+      14.4
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/sausage.glb",
+    "raw": "pieces/sausage.raw.webp",
+    "cooked": "pieces/sausage.cooked.webp",
+    "preview": "previews/sausage.webp"
+   },
+   "bytes": 25754
+  },
+  {
+   "name": "steak",
+   "zh": "牛排",
+   "en": "steak, whole and sliced",
+   "category": "meat",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "whole",
+     "size_mm": [
+      124.4,
+      23.3,
+      84.0
+     ],
+     "triangles": 700
+    },
+    {
+     "variant": 1,
+     "cut": "slice",
+     "size_mm": [
+      25.3,
+      23.1,
+      80.1
+     ],
+     "triangles": 700
+    },
+    {
+     "variant": 2,
+     "cut": "slice",
+     "size_mm": [
+      25.7,
+      23.2,
+      85.3
+     ],
+     "triangles": 700
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/steak.glb",
+    "raw": "pieces/steak.raw.webp",
+    "cooked": "pieces/steak.cooked.webp",
+    "preview": "previews/steak.webp"
+   },
+   "bytes": 84996
+  },
+  {
+   "name": "dried_shrimp",
+   "zh": "虾皮/海米",
+   "en": "dried shrimp",
+   "category": "seafood",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.4.4",
+     "size_mm": [
+      10.5,
+      4.4,
+      4.4
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.5.4",
+     "size_mm": [
+      10.6,
+      4.4,
+      5.5
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:9.4.5",
+     "size_mm": [
+      9.5,
+      5.5,
+      4.4
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/dried_shrimp.glb",
+    "raw": "pieces/dried_shrimp.raw.webp",
+    "cooked": "pieces/dried_shrimp.cooked.webp",
+    "preview": "previews/dried_shrimp.webp"
+   },
+   "bytes": 12858
+  },
+  {
+   "name": "fish_fillet",
+   "zh": "鱼片/鱼块",
+   "en": "fish, cut",
+   "category": "seafood",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mchunk",
+     "size_mm": [
+      35.8,
+      27.3,
+      28.8
+     ],
+     "triangles": 336
+    },
+    {
+     "variant": 1,
+     "cut": "mchunk",
+     "size_mm": [
+      30.2,
+      23.5,
+      27.4
+     ],
+     "triangles": 352
+    },
+    {
+     "variant": 2,
+     "cut": "mchunk",
+     "size_mm": [
+      34.5,
+      27.3,
+      32.9
+     ],
+     "triangles": 332
+    },
+    {
+     "variant": 3,
+     "cut": "mslice",
+     "size_mm": [
+      62.7,
+      9.3,
+      45.1
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 4,
+     "cut": "mslice",
+     "size_mm": [
+      63.6,
+      5.4,
+      46.4
+     ],
+     "triangles": 216
+    },
+    {
+     "variant": 5,
+     "cut": "mslice",
+     "size_mm": [
+      55.3,
+      8.0,
+      37.3
+     ],
+     "triangles": 216
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/fish_fillet.glb",
+    "raw": "pieces/fish_fillet.raw.webp",
+    "cooked": "pieces/fish_fillet.cooked.webp",
+    "preview": "previews/fish_fillet.webp"
+   },
+   "bytes": 99364
+  },
+  {
+   "name": "salmon",
+   "zh": "三文鱼块",
+   "en": "salmon fillet",
+   "category": "seafood",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "whole",
+     "size_mm": [
+      112.0,
+      24.1,
+      60.0
+     ],
+     "triangles": 480
+    },
+    {
+     "variant": 1,
+     "cut": "whole",
+     "size_mm": [
+      112.0,
+      24.1,
+      55.1
+     ],
+     "triangles": 480
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/salmon.glb",
+    "raw": "pieces/salmon.raw.webp",
+    "cooked": "pieces/salmon.cooked.webp",
+    "preview": "previews/salmon.webp"
+   },
+   "bytes": 44924
+  },
+  {
+   "name": "shrimp",
+   "zh": "虾仁",
+   "en": "shrimp (shelled)",
+   "category": "seafood",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      38.7,
+      8.3,
+      29.2
+     ],
+     "triangles": 600
+    }
+   ],
+   "morphs": [
+    "curl"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/shrimp.glb",
+    "raw": "pieces/shrimp.raw.webp",
+    "cooked": "pieces/shrimp.cooked.webp",
+    "preview": "previews/shrimp.webp"
+   },
+   "bytes": 44780
+  },
+  {
+   "name": "whole-fish",
+   "zh": "整鱼",
+   "en": "a whole fish",
+   "category": "seafood",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "whole",
+     "size_mm": [
+      146.9,
+      23.0,
+      56.5
+     ],
+     "triangles": 768
+    },
+    {
+     "variant": 1,
+     "cut": "whole",
+     "size_mm": [
+      146.9,
+      23.0,
+      56.8
+     ],
+     "triangles": 768
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/whole-fish.glb",
+    "raw": "pieces/whole-fish.raw.webp",
+    "cooked": "pieces/whole-fish.cooked.webp",
+    "preview": "previews/whole-fish.webp"
+   },
+   "bytes": 76004
+  },
+  {
+   "name": "boiled_egg",
+   "zh": "水煮蛋",
+   "en": "boiled egg",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "wedge:half",
+     "size_mm": [
+      44.0,
+      20.9,
+      57.2
+     ],
+     "triangles": 114
+    },
+    {
+     "variant": 1,
+     "cut": "wedge:half",
+     "size_mm": [
+      44.0,
+      20.9,
+      57.2
+     ],
+     "triangles": 114
+    },
+    {
+     "variant": 2,
+     "cut": "wedge",
+     "size_mm": [
+      21.5,
+      18.2,
+      57.2
+     ],
+     "triangles": 98
+    },
+    {
+     "variant": 3,
+     "cut": "wedge",
+     "size_mm": [
+      21.5,
+      21.3,
+      57.2
+     ],
+     "triangles": 66
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/boiled_egg.glb",
+    "raw": "pieces/boiled_egg.raw.webp",
+    "cooked": "pieces/boiled_egg.cooked.webp",
+    "preview": "previews/boiled_egg.webp"
+   },
+   "bytes": 22274
+  },
+  {
+   "name": "century_egg",
+   "zh": "皮蛋",
+   "en": "century egg",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "wedge",
+     "size_mm": [
+      21.5,
+      18.2,
+      57.2
+     ],
+     "triangles": 98
+    },
+    {
+     "variant": 1,
+     "cut": "wedge",
+     "size_mm": [
+      21.5,
+      21.3,
+      57.2
+     ],
+     "triangles": 66
+    },
+    {
+     "variant": 2,
+     "cut": "wedge",
+     "size_mm": [
+      21.5,
+      18.2,
+      57.2
+     ],
+     "triangles": 98
+    },
+    {
+     "variant": 3,
+     "cut": "wedge:half",
+     "size_mm": [
+      44.0,
+      20.9,
+      57.2
+     ],
+     "triangles": 114
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/century_egg.glb",
+    "raw": "pieces/century_egg.raw.webp",
+    "cooked": "pieces/century_egg.cooked.webp",
+    "preview": "previews/century_egg.webp"
+   },
+   "bytes": 20160
+  },
+  {
+   "name": "dried_tofu",
+   "zh": "豆干",
+   "en": "dried tofu",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:irreg",
+     "size_mm": [
+      34.0,
+      6.5,
+      36.8
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:irreg",
+     "size_mm": [
+      34.0,
+      4.9,
+      36.5
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "shred",
+     "size_mm": [
+      36.4,
+      6.0,
+      9.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      37.2,
+      5.9,
+      12.9
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "dice",
+     "size_mm": [
+      18.6,
+      18.4,
+      17.2
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/dried_tofu.glb",
+    "raw": "pieces/dried_tofu.raw.webp",
+    "cooked": "pieces/dried_tofu.cooked.webp",
+    "preview": "previews/dried_tofu.webp"
+   },
+   "bytes": 39758
+  },
+  {
+   "name": "egg-curd",
+   "zh": "炒蛋块",
+   "en": "scrambled-egg curd",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      36.7,
+      28.5,
+      34.7
+     ],
+     "triangles": 1800
+    },
+    {
+     "variant": 1,
+     "cut": "default",
+     "size_mm": [
+      35.0,
+      25.5,
+      34.8
+     ],
+     "triangles": 1800
+    },
+    {
+     "variant": 2,
+     "cut": "default",
+     "size_mm": [
+      25.0,
+      17.7,
+      25.5
+     ],
+     "triangles": 1600
+    },
+    {
+     "variant": 3,
+     "cut": "default",
+     "size_mm": [
+      33.4,
+      23.1,
+      34.4
+     ],
+     "triangles": 1800
+    }
+   ],
+   "morphs": [
+    "dry",
+    "sheet",
+    "clump"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/egg-curd.glb",
+    "raw": "pieces/egg-curd.raw.webp",
+    "cooked": "pieces/egg-curd.cooked.webp",
+    "preview": "previews/egg-curd.webp"
+   },
+   "bytes": 532172
+  },
+  {
+   "name": "egg_tofu",
+   "zh": "日本豆腐",
+   "en": "egg tofu",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:round",
+     "size_mm": [
+      30.0,
+      12.1,
+      30.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:round",
+     "size_mm": [
+      30.0,
+      10.9,
+      30.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "slice:round",
+     "size_mm": [
+      30.0,
+      12.2,
+      30.0
+     ],
+     "triangles": 128
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/egg_tofu.glb",
+    "raw": "pieces/egg_tofu.raw.webp",
+    "cooked": "pieces/egg_tofu.cooked.webp",
+    "preview": "previews/egg_tofu.webp"
+   },
+   "bytes": 17390
+  },
+  {
+   "name": "fried-egg",
+   "zh": "煎蛋",
+   "en": "fried egg",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "whole",
+     "size_mm": [
+      98.5,
+      15.0,
+      80.0
+     ],
+     "triangles": 1040
+    },
+    {
+     "variant": 1,
+     "cut": "whole",
+     "size_mm": [
+      95.3,
+      15.0,
+      82.6
+     ],
+     "triangles": 1040
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/fried-egg.glb",
+    "raw": "pieces/fried-egg.raw.webp",
+    "cooked": "pieces/fried-egg.cooked.webp",
+    "preview": "previews/fried-egg.webp"
+   },
+   "bytes": 62392
+  },
+  {
+   "name": "omelette",
+   "zh": "蛋卷",
+   "en": "omelette",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "whole",
+     "size_mm": [
+      83.9,
+      23.3,
+      46.0
+     ],
+     "triangles": 700
+    },
+    {
+     "variant": 1,
+     "cut": "whole",
+     "size_mm": [
+      84.0,
+      23.6,
+      52.0
+     ],
+     "triangles": 700
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/omelette.glb",
+    "raw": "pieces/omelette.raw.webp",
+    "cooked": "pieces/omelette.cooked.webp",
+    "preview": "previews/omelette.webp"
+   },
+   "bytes": 41850
+  },
+  {
+   "name": "soft_tofu",
+   "zh": "嫩豆腐",
+   "en": "soft tofu",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "dice:cube",
+     "size_mm": [
+      28.8,
+      30.2,
+      25.1
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 1,
+     "cut": "dice:cube",
+     "size_mm": [
+      28.1,
+      25.9,
+      24.7
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 2,
+     "cut": "dice:cube",
+     "size_mm": [
+      26.8,
+      30.2,
+      29.7
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "chunk",
+     "size_mm": [
+      29.3,
+      26.7,
+      32.9
+     ],
+     "triangles": 204
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/soft_tofu.glb",
+    "raw": "pieces/soft_tofu.raw.webp",
+    "cooked": "pieces/soft_tofu.cooked.webp",
+    "preview": "previews/soft_tofu.webp"
+   },
+   "bytes": 31270
+  },
+  {
+   "name": "tofu",
+   "zh": "豆腐",
+   "en": "tofu",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "dice:cube",
+     "size_mm": [
+      24.9,
+      26.2,
+      21.7
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 1,
+     "cut": "dice:cube",
+     "size_mm": [
+      24.4,
+      22.5,
+      21.4
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 2,
+     "cut": "dice:cube",
+     "size_mm": [
+      23.3,
+      26.2,
+      25.7
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "slice:irreg",
+     "size_mm": [
+      27.1,
+      8.6,
+      27.4
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "slice:irreg",
+     "size_mm": [
+      26.5,
+      9.0,
+      27.4
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 5,
+     "cut": "dice",
+     "size_mm": [
+      12.2,
+      14.4,
+      13.5
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/tofu.glb",
+    "raw": "pieces/tofu.raw.webp",
+    "cooked": "pieces/tofu.cooked.webp",
+    "preview": "previews/tofu.webp"
+   },
+   "bytes": 41996
+  },
+  {
+   "name": "tofu_skin",
+   "zh": "千张/腐竹",
+   "en": "tofu skin",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "petal:strip",
+     "size_mm": [
+      52.6,
+      2.0,
+      15.6
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 1,
+     "cut": "petal:strip",
+     "size_mm": [
+      51.4,
+      2.0,
+      15.5
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 2,
+     "cut": "shred",
+     "size_mm": [
+      48.2,
+      7.7,
+      16.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      48.9,
+      7.7,
+      19.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "petal",
+     "size_mm": [
+      53.3,
+      3.6,
+      39.4
+     ],
+     "triangles": 192
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/tofu_skin.glb",
+    "raw": "pieces/tofu_skin.raw.webp",
+    "cooked": "pieces/tofu_skin.cooked.webp",
+    "preview": "previews/tofu_skin.webp"
+   },
+   "bytes": 41310
+  },
+  {
+   "name": "wheat_gluten",
+   "zh": "面筋",
+   "en": "wheat gluten",
+   "category": "egg & tofu",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      38.9,
+      31.5,
+      34.5
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      35.5,
+      31.2,
+      34.9
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:irreg",
+     "size_mm": [
+      32.0,
+      10.0,
+      34.5
+     ],
+     "triangles": 128
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/wheat_gluten.glb",
+    "raw": "pieces/wheat_gluten.raw.webp",
+    "cooked": "pieces/wheat_gluten.cooked.webp",
+    "preview": "previews/wheat_gluten.webp"
+   },
+   "bytes": 31818
+  },
+  {
+   "name": "asparagus",
+   "zh": "芦笋",
+   "en": "asparagus",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "length",
+     "size_mm": [
+      54.7,
+      8.0,
+      10.1
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "length",
+     "size_mm": [
+      53.3,
+      8.0,
+      10.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      50.2,
+      8.0,
+      9.9
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/asparagus.glb",
+    "raw": "pieces/asparagus.raw.webp",
+    "cooked": "pieces/asparagus.cooked.webp",
+    "preview": "previews/asparagus.webp"
+   },
+   "bytes": 25798
+  },
+  {
+   "name": "bamboo_shoot",
+   "zh": "笋",
+   "en": "bamboo shoot",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:irreg",
+     "size_mm": [
+      32.0,
+      5.5,
+      34.7
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:irreg",
+     "size_mm": [
+      32.0,
+      4.0,
+      34.3
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "shred",
+     "size_mm": [
+      34.2,
+      5.6,
+      8.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      34.8,
+      5.6,
+      11.8
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "chunk",
+     "size_mm": [
+      37.8,
+      29.4,
+      35.1
+     ],
+     "triangles": 178
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/bamboo_shoot.glb",
+    "raw": "pieces/bamboo_shoot.raw.webp",
+    "cooked": "pieces/bamboo_shoot.cooked.webp",
+    "preview": "previews/bamboo_shoot.webp"
+   },
+   "bytes": 40604
+  },
+  {
+   "name": "bean_sprout",
+   "zh": "豆芽",
+   "en": "bean sprout",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "strand:head",
+     "size_mm": [
+      46.6,
+      6.4,
+      16.4
+     ],
+     "triangles": 100
+    },
+    {
+     "variant": 1,
+     "cut": "strand:head",
+     "size_mm": [
+      47.0,
+      6.9,
+      14.2
+     ],
+     "triangles": 100
+    },
+    {
+     "variant": 2,
+     "cut": "strand:head",
+     "size_mm": [
+      47.0,
+      6.1,
+      15.1
+     ],
+     "triangles": 100
+    },
+    {
+     "variant": 3,
+     "cut": "strand",
+     "size_mm": [
+      46.3,
+      5.0,
+      14.5
+     ],
+     "triangles": 100
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/bean_sprout.glb",
+    "raw": "pieces/bean_sprout.raw.webp",
+    "cooked": "pieces/bean_sprout.cooked.webp",
+    "preview": "previews/bean_sprout.webp"
+   },
+   "bytes": 28024
+  },
+  {
+   "name": "broccoli-floret",
+   "zh": "西兰花",
+   "en": "broccoli floret",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      29.5,
+      28.2,
+      31.7
+     ],
+     "triangles": 1400
+    }
+   ],
+   "morphs": [
+    "limp"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/broccoli-floret.glb",
+    "raw": "pieces/broccoli-floret.raw.webp",
+    "cooked": "pieces/broccoli-floret.cooked.webp",
+    "preview": "previews/broccoli-floret.webp"
+   },
+   "bytes": 148268
+  },
+  {
+   "name": "carrot",
+   "zh": "胡萝卜",
+   "en": "carrot",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      34.0,
+      27.5,
+      30.2
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      31.0,
+      27.3,
+      30.5
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:round",
+     "size_mm": [
+      28.0,
+      4.9,
+      28.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:round",
+     "size_mm": [
+      28.0,
+      3.9,
+      28.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      32.0,
+      4.9,
+      10.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      26.9,
+      4.9,
+      11.1
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "dice",
+     "size_mm": [
+      13.9,
+      15.7,
+      15.3
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      14.2,
+      13.3,
+      14.5
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/carrot.glb",
+    "raw": "pieces/carrot.raw.webp",
+    "cooked": "pieces/carrot.cooked.webp",
+    "preview": "previews/carrot.webp"
+   },
+   "bytes": 66492
+  },
+  {
+   "name": "cauliflower-floret",
+   "zh": "花菜",
+   "en": "cauliflower floret",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      29.5,
+      28.2,
+      31.7
+     ],
+     "triangles": 1400
+    }
+   ],
+   "morphs": [
+    "limp"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/cauliflower-floret.glb",
+    "raw": "pieces/cauliflower-floret.raw.webp",
+    "cooked": "pieces/cauliflower-floret.cooked.webp",
+    "preview": "previews/cauliflower-floret.webp"
+   },
+   "bytes": 160412
+  },
+  {
+   "name": "celery",
+   "zh": "芹菜",
+   "en": "celery",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "length",
+     "size_mm": [
+      32.9,
+      5.0,
+      9.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "length",
+     "size_mm": [
+      32.0,
+      5.0,
+      9.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      30.2,
+      5.0,
+      9.5
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "slice:oval",
+     "size_mm": [
+      18.6,
+      3.7,
+      12.1
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "dice",
+     "size_mm": [
+      16.4,
+      16.3,
+      15.2
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/celery.glb",
+    "raw": "pieces/celery.raw.webp",
+    "cooked": "pieces/celery.cooked.webp",
+    "preview": "previews/celery.webp"
+   },
+   "bytes": 34998
+  },
+  {
+   "name": "celtuce",
+   "zh": "莴笋",
+   "en": "celtuce",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:oval",
+     "size_mm": [
+      39.7,
+      5.8,
+      26.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:oval",
+     "size_mm": [
+      39.7,
+      4.4,
+      25.9
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "shred",
+     "size_mm": [
+      34.2,
+      5.6,
+      8.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      34.8,
+      5.6,
+      11.8
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "chunk",
+     "size_mm": [
+      37.8,
+      29.4,
+      35.1
+     ],
+     "triangles": 178
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/celtuce.glb",
+    "raw": "pieces/celtuce.raw.webp",
+    "cooked": "pieces/celtuce.cooked.webp",
+    "preview": "previews/celtuce.webp"
+   },
+   "bytes": 38300
+  },
+  {
+   "name": "chilli",
+   "zh": "辣椒（鲜）",
+   "en": "fresh chilli",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ring",
+     "size_mm": [
+      10.4,
+      4.3,
+      9.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "ring",
+     "size_mm": [
+      9.8,
+      4.3,
+      10.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "ring",
+     "size_mm": [
+      9.8,
+      4.3,
+      10.2
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "length",
+     "size_mm": [
+      44.2,
+      16.0,
+      17.5
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "length",
+     "size_mm": [
+      46.8,
+      16.0,
+      17.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "bit",
+     "size_mm": [
+      6.5,
+      0.7,
+      3.8
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 6,
+     "cut": "bit",
+     "size_mm": [
+      6.6,
+      0.7,
+      2.8
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/chilli.glb",
+    "raw": "pieces/chilli.raw.webp",
+    "cooked": "pieces/chilli.cooked.webp",
+    "preview": "previews/chilli.webp"
+   },
+   "bytes": 37832
+  },
+  {
+   "name": "chive",
+   "zh": "韭菜",
+   "en": "Chinese chive",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "length",
+     "size_mm": [
+      37.9,
+      0.8,
+      4.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "length",
+     "size_mm": [
+      36.9,
+      0.8,
+      4.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      34.7,
+      0.8,
+      4.6
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/chive.glb",
+    "raw": "pieces/chive.raw.webp",
+    "cooked": "pieces/chive.cooked.webp",
+    "preview": "previews/chive.webp"
+   },
+   "bytes": 16046
+  },
+  {
+   "name": "corn",
+   "zh": "玉米粒",
+   "en": "corn kernel",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:8.7.10",
+     "size_mm": [
+      6.9,
+      8.9,
+      6.4
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:7.8.10",
+     "size_mm": [
+      6.0,
+      9.0,
+      7.2
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:8.8.9",
+     "size_mm": [
+      6.9,
+      8.1,
+      7.3
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/corn.glb",
+    "raw": "pieces/corn.raw.webp",
+    "cooked": "pieces/corn.cooked.webp",
+    "preview": "previews/corn.webp"
+   },
+   "bytes": 12320
+  },
+  {
+   "name": "cucumber",
+   "zh": "黄瓜",
+   "en": "cucumber",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:round",
+     "size_mm": [
+      30.0,
+      5.8,
+      30.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:round",
+     "size_mm": [
+      30.0,
+      4.3,
+      30.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "chunk",
+     "size_mm": [
+      34.1,
+      29.4,
+      32.9
+     ],
+     "triangles": 182
+    },
+    {
+     "variant": 3,
+     "cut": "chunk",
+     "size_mm": [
+      29.3,
+      26.7,
+      32.9
+     ],
+     "triangles": 204
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      34.4,
+      5.2,
+      11.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      28.9,
+      5.2,
+      12.0
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "dice",
+     "size_mm": [
+      14.9,
+      16.8,
+      16.4
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/cucumber.glb",
+    "raw": "pieces/cucumber.raw.webp",
+    "cooked": "pieces/cucumber.cooked.webp",
+    "preview": "previews/cucumber.webp"
+   },
+   "bytes": 65790
+  },
+  {
+   "name": "daikon",
+   "zh": "白萝卜",
+   "en": "daikon",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      41.3,
+      33.4,
+      36.6
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      37.7,
+      33.1,
+      37.1
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:round",
+     "size_mm": [
+      34.0,
+      6.0,
+      34.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:round",
+     "size_mm": [
+      34.0,
+      4.7,
+      34.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      39.4,
+      5.9,
+      13.5
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      33.0,
+      5.9,
+      13.5
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "dice",
+     "size_mm": [
+      16.9,
+      19.0,
+      18.6
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      17.2,
+      16.1,
+      17.7
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/daikon.glb",
+    "raw": "pieces/daikon.raw.webp",
+    "cooked": "pieces/daikon.cooked.webp",
+    "preview": "previews/daikon.webp"
+   },
+   "bytes": 60766
+  },
+  {
+   "name": "edamame",
+   "zh": "毛豆/蚕豆",
+   "en": "broad bean",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.7.5",
+     "size_mm": [
+      13.4,
+      6.9,
+      9.9
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.6.5",
+     "size_mm": [
+      13.4,
+      7.0,
+      8.4
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/edamame.glb",
+    "raw": "pieces/edamame.raw.webp",
+    "cooked": "pieces/edamame.cooked.webp",
+    "preview": "previews/edamame.webp"
+   },
+   "bytes": 8646
+  },
+  {
+   "name": "eggplant",
+   "zh": "茄子",
+   "en": "eggplant",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      46.2,
+      37.4,
+      40.9
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      42.1,
+      37.0,
+      41.4
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "chunk",
+     "size_mm": [
+      43.2,
+      37.2,
+      41.7
+     ],
+     "triangles": 182
+    },
+    {
+     "variant": 3,
+     "cut": "slice:round",
+     "size_mm": [
+      38.0,
+      8.8,
+      38.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      46.4,
+      10.0,
+      19.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      38.8,
+      10.1,
+      19.1
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/eggplant.glb",
+    "raw": "pieces/eggplant.raw.webp",
+    "cooked": "pieces/eggplant.cooked.webp",
+    "preview": "previews/eggplant.webp"
+   },
+   "bytes": 66032
+  },
+  {
+   "name": "garlic_sprout",
+   "zh": "蒜苗/蒜薹",
+   "en": "garlic sprout",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "length",
+     "size_mm": [
+      35.1,
+      5.4,
+      6.8
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "length",
+     "size_mm": [
+      34.2,
+      5.4,
+      6.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      32.2,
+      5.4,
+      6.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "ring",
+     "size_mm": [
+      6.3,
+      4.2,
+      5.2
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/garlic_sprout.glb",
+    "raw": "pieces/garlic_sprout.raw.webp",
+    "cooked": "pieces/garlic_sprout.cooked.webp",
+    "preview": "previews/garlic_sprout.webp"
+   },
+   "bytes": 33350
+  },
+  {
+   "name": "green_bean",
+   "zh": "豆角/四季豆",
+   "en": "green bean",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "length",
+     "size_mm": [
+      43.4,
+      5.1,
+      8.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "length",
+     "size_mm": [
+      42.2,
+      5.1,
+      8.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      39.7,
+      5.1,
+      8.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      20.9,
+      22.5,
+      22.2
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/green_bean.glb",
+    "raw": "pieces/green_bean.raw.webp",
+    "cooked": "pieces/green_bean.cooked.webp",
+    "preview": "previews/green_bean.webp"
+   },
+   "bytes": 28190
+  },
+  {
+   "name": "green_chilli",
+   "zh": "青辣椒",
+   "en": "green chilli",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ring",
+     "size_mm": [
+      11.4,
+      4.6,
+      10.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "ring",
+     "size_mm": [
+      10.8,
+      4.6,
+      11.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      53.2,
+      19.8,
+      21.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "length",
+     "size_mm": [
+      54.7,
+      19.8,
+      21.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "bit",
+     "size_mm": [
+      6.8,
+      0.8,
+      2.8
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/green_chilli.glb",
+    "raw": "pieces/green_chilli.raw.webp",
+    "cooked": "pieces/green_chilli.cooked.webp",
+    "preview": "previews/green_chilli.webp"
+   },
+   "bytes": 27668
+  },
+  {
+   "name": "green_pepper",
+   "zh": "青椒",
+   "en": "green pepper",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "petal",
+     "size_mm": [
+      43.9,
+      7.7,
+      31.5
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 1,
+     "cut": "petal",
+     "size_mm": [
+      43.4,
+      7.4,
+      30.3
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 2,
+     "cut": "petal",
+     "size_mm": [
+      41.0,
+      7.0,
+      28.8
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 3,
+     "cut": "petal:strip",
+     "size_mm": [
+      40.9,
+      5.3,
+      12.2
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 4,
+     "cut": "petal:strip",
+     "size_mm": [
+      43.2,
+      5.2,
+      13.0
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 5,
+     "cut": "ring",
+     "size_mm": [
+      37.7,
+      9.8,
+      34.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "dice",
+     "size_mm": [
+      17.9,
+      20.1,
+      19.7
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/green_pepper.glb",
+    "raw": "pieces/green_pepper.raw.webp",
+    "cooked": "pieces/green_pepper.cooked.webp",
+    "preview": "previews/green_pepper.webp"
+   },
+   "bytes": 61812
+  },
+  {
+   "name": "leek",
+   "zh": "大葱",
+   "en": "leek scallion",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:oval",
+     "size_mm": [
+      27.3,
+      4.4,
+      17.8
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:oval",
+     "size_mm": [
+      27.3,
+      3.5,
+      17.8
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "length",
+     "size_mm": [
+      21.2,
+      14.8,
+      15.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "length",
+     "size_mm": [
+      21.8,
+      14.8,
+      15.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "ring",
+     "size_mm": [
+      20.8,
+      7.4,
+      23.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      20.9,
+      3.7,
+      8.5
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "shred",
+     "size_mm": [
+      22.3,
+      3.8,
+      6.6
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/leek.glb",
+    "raw": "pieces/leek.raw.webp",
+    "cooked": "pieces/leek.cooked.webp",
+    "preview": "previews/leek.webp"
+   },
+   "bytes": 51150
+  },
+  {
+   "name": "lotus_root",
+   "zh": "莲藕",
+   "en": "lotus root",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:round",
+     "size_mm": [
+      42.0,
+      7.3,
+      42.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:round",
+     "size_mm": [
+      42.0,
+      5.3,
+      42.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "chunk",
+     "size_mm": [
+      47.7,
+      41.1,
+      46.0
+     ],
+     "triangles": 182
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      22.0,
+      23.6,
+      23.3
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/lotus_root.glb",
+    "raw": "pieces/lotus_root.raw.webp",
+    "cooked": "pieces/lotus_root.cooked.webp",
+    "preview": "previews/lotus_root.webp"
+   },
+   "bytes": 38404
+  },
+  {
+   "name": "mash",
+   "zh": "土豆泥",
+   "en": "mashed potato, a mound",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mound",
+     "size_mm": [
+      92.1,
+      28.1,
+      87.3
+     ],
+     "triangles": 1280
+    },
+    {
+     "variant": 1,
+     "cut": "mound",
+     "size_mm": [
+      91.9,
+      21.7,
+      87.9
+     ],
+     "triangles": 1280
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/mash.glb",
+    "raw": "pieces/mash.raw.webp",
+    "cooked": "pieces/mash.cooked.webp",
+    "preview": "previews/mash.webp"
+   },
+   "bytes": 69662
+  },
+  {
+   "name": "onion",
+   "zh": "洋葱",
+   "en": "onion",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "petal",
+     "size_mm": [
+      41.5,
+      7.2,
+      29.8
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 1,
+     "cut": "petal",
+     "size_mm": [
+      41.0,
+      6.8,
+      28.6
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 2,
+     "cut": "petal:strip",
+     "size_mm": [
+      37.6,
+      3.8,
+      11.1
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 3,
+     "cut": "petal:strip",
+     "size_mm": [
+      38.6,
+      4.0,
+      11.6
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 4,
+     "cut": "petal:strip",
+     "size_mm": [
+      40.8,
+      3.9,
+      12.3
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 5,
+     "cut": "dice",
+     "size_mm": [
+      16.0,
+      18.9,
+      17.7
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 6,
+     "cut": "ring",
+     "size_mm": [
+      31.7,
+      4.9,
+      36.4
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/onion.glb",
+    "raw": "pieces/onion.raw.webp",
+    "cooked": "pieces/onion.cooked.webp",
+    "preview": "previews/onion.webp"
+   },
+   "bytes": 59286
+  },
+  {
+   "name": "pea",
+   "zh": "青豆",
+   "en": "pea",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.10.10",
+     "size_mm": [
+      7.6,
+      7.9,
+      8.1
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.9.10",
+     "size_mm": [
+      7.7,
+      8.0,
+      7.2
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:9.10.9",
+     "size_mm": [
+      6.9,
+      7.2,
+      8.1
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pea.glb",
+    "raw": "pieces/pea.raw.webp",
+    "cooked": "pieces/pea.cooked.webp",
+    "preview": "previews/pea.webp"
+   },
+   "bytes": 12236
+  },
+  {
+   "name": "potato",
+   "zh": "土豆",
+   "en": "potato",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      38.9,
+      31.5,
+      34.5
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      35.5,
+      31.2,
+      34.9
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:round",
+     "size_mm": [
+      32.0,
+      5.6,
+      32.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:round",
+     "size_mm": [
+      32.0,
+      4.4,
+      32.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      36.9,
+      5.6,
+      12.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      31.0,
+      5.6,
+      12.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "dice",
+     "size_mm": [
+      15.9,
+      17.9,
+      17.5
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      16.2,
+      15.2,
+      16.6
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/potato.glb",
+    "raw": "pieces/potato.raw.webp",
+    "cooked": "pieces/potato.cooked.webp",
+    "preview": "previews/potato.webp"
+   },
+   "bytes": 60990
+  },
+  {
+   "name": "pumpkin",
+   "zh": "南瓜",
+   "en": "pumpkin",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      41.3,
+      33.4,
+      36.6
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      37.7,
+      33.1,
+      37.1
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:irreg",
+     "size_mm": [
+      34.0,
+      10.6,
+      36.7
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:irreg",
+     "size_mm": [
+      35.4,
+      9.6,
+      35.8
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "dice",
+     "size_mm": [
+      18.6,
+      18.4,
+      17.2
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pumpkin.glb",
+    "raw": "pieces/pumpkin.raw.webp",
+    "cooked": "pieces/pumpkin.cooked.webp",
+    "preview": "previews/pumpkin.webp"
+   },
+   "bytes": 55716
+  },
+  {
+   "name": "red_pepper",
+   "zh": "红椒",
+   "en": "red pepper",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "petal",
+     "size_mm": [
+      43.9,
+      7.7,
+      31.5
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 1,
+     "cut": "petal",
+     "size_mm": [
+      43.4,
+      7.4,
+      30.3
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 2,
+     "cut": "petal:strip",
+     "size_mm": [
+      39.8,
+      5.1,
+      11.8
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 3,
+     "cut": "petal:strip",
+     "size_mm": [
+      40.9,
+      5.3,
+      12.2
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 4,
+     "cut": "ring",
+     "size_mm": [
+      34.1,
+      9.8,
+      38.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "dice",
+     "size_mm": [
+      16.9,
+      20.0,
+      18.7
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/red_pepper.glb",
+    "raw": "pieces/red_pepper.raw.webp",
+    "cooked": "pieces/red_pepper.cooked.webp",
+    "preview": "previews/red_pepper.webp"
+   },
+   "bytes": 53214
+  },
+  {
+   "name": "sweet_potato",
+   "zh": "红薯/山药类",
+   "en": "sweet potato",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      38.9,
+      31.5,
+      34.5
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      35.5,
+      31.2,
+      34.9
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:round",
+     "size_mm": [
+      32.0,
+      5.6,
+      32.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:round",
+     "size_mm": [
+      32.0,
+      4.4,
+      32.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      36.9,
+      5.6,
+      12.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 5,
+     "cut": "shred",
+     "size_mm": [
+      31.0,
+      5.6,
+      12.7
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 6,
+     "cut": "dice",
+     "size_mm": [
+      15.9,
+      17.9,
+      17.5
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 7,
+     "cut": "dice",
+     "size_mm": [
+      16.2,
+      15.2,
+      16.6
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/sweet_potato.glb",
+    "raw": "pieces/sweet_potato.raw.webp",
+    "cooked": "pieces/sweet_potato.cooked.webp",
+    "preview": "previews/sweet_potato.webp"
+   },
+   "bytes": 70214
+  },
+  {
+   "name": "taro",
+   "zh": "芋头",
+   "en": "taro",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      41.3,
+      33.4,
+      36.6
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      37.7,
+      33.1,
+      37.1
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "dice",
+     "size_mm": [
+      17.3,
+      19.7,
+      19.1
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      17.8,
+      19.1,
+      18.9
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/taro.glb",
+    "raw": "pieces/taro.raw.webp",
+    "cooked": "pieces/taro.cooked.webp",
+    "preview": "previews/taro.webp"
+   },
+   "bytes": 38314
+  },
+  {
+   "name": "tomato-wedge",
+   "zh": "番茄块",
+   "en": "tomato wedge",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      25.0,
+      23.9,
+      47.5
+     ],
+     "triangles": 1668
+    },
+    {
+     "variant": 1,
+     "cut": "default",
+     "size_mm": [
+      24.4,
+      20.2,
+      47.5
+     ],
+     "triangles": 1618
+    },
+    {
+     "variant": 2,
+     "cut": "default",
+     "size_mm": [
+      25.5,
+      24.8,
+      25.5
+     ],
+     "triangles": 1186
+    },
+    {
+     "variant": 3,
+     "cut": "default",
+     "size_mm": [
+      26.4,
+      25.9,
+      26.6
+     ],
+     "triangles": 1148
+    }
+   ],
+   "morphs": [
+    "slump",
+    "shrink"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/tomato-wedge.glb",
+    "raw": "pieces/tomato-wedge.raw.webp",
+    "cooked": "pieces/tomato-wedge.cooked.webp",
+    "preview": "previews/tomato-wedge.webp"
+   },
+   "bytes": 364906
+  },
+  {
+   "name": "winter_melon",
+   "zh": "冬瓜",
+   "en": "winter melon",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      43.7,
+      35.4,
+      38.8
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      39.9,
+      35.0,
+      39.3
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:irreg",
+     "size_mm": [
+      36.0,
+      11.2,
+      38.8
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:irreg",
+     "size_mm": [
+      37.5,
+      10.2,
+      37.9
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "dice",
+     "size_mm": [
+      19.7,
+      19.5,
+      18.2
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/winter_melon.glb",
+    "raw": "pieces/winter_melon.raw.webp",
+    "cooked": "pieces/winter_melon.cooked.webp",
+    "preview": "previews/winter_melon.webp"
+   },
+   "bytes": 53766
+  },
+  {
+   "name": "yam",
+   "zh": "山药",
+   "en": "Chinese yam",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      36.5,
+      29.5,
+      32.3
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      33.3,
+      29.2,
+      32.7
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:round",
+     "size_mm": [
+      30.0,
+      8.0,
+      30.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:round",
+     "size_mm": [
+      30.0,
+      7.0,
+      30.0
+     ],
+     "triangles": 128
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/yam.glb",
+    "raw": "pieces/yam.raw.webp",
+    "cooked": "pieces/yam.cooked.webp",
+    "preview": "previews/yam.webp"
+   },
+   "bytes": 49134
+  },
+  {
+   "name": "yellow_pepper",
+   "zh": "黄椒",
+   "en": "yellow pepper",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "petal",
+     "size_mm": [
+      43.9,
+      7.7,
+      31.5
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 1,
+     "cut": "petal",
+     "size_mm": [
+      43.4,
+      7.4,
+      30.3
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 2,
+     "cut": "petal:strip",
+     "size_mm": [
+      39.8,
+      5.1,
+      11.8
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      18.8,
+      20.2,
+      20.0
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/yellow_pepper.glb",
+    "raw": "pieces/yellow_pepper.raw.webp",
+    "cooked": "pieces/yellow_pepper.cooked.webp",
+    "preview": "previews/yellow_pepper.webp"
+   },
+   "bytes": 36444
+  },
+  {
+   "name": "zucchini",
+   "zh": "西葫芦",
+   "en": "zucchini",
+   "category": "vegetable",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:round",
+     "size_mm": [
+      36.0,
+      7.6,
+      36.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:round",
+     "size_mm": [
+      36.0,
+      5.9,
+      36.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "chunk",
+     "size_mm": [
+      40.9,
+      35.2,
+      39.5
+     ],
+     "triangles": 182
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      18.8,
+      20.2,
+      20.0
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/zucchini.glb",
+    "raw": "pieces/zucchini.raw.webp",
+    "cooked": "pieces/zucchini.cooked.webp",
+    "preview": "previews/zucchini.webp"
+   },
+   "bytes": 40566
+  },
+  {
+   "name": "bok_choy",
+   "zh": "青菜/上海青",
+   "en": "bok choy",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf",
+     "size_mm": [
+      70.0,
+      15.1,
+      71.7
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 1,
+     "cut": "leaf",
+     "size_mm": [
+      70.0,
+      16.4,
+      71.7
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 2,
+     "cut": "leaf",
+     "size_mm": [
+      70.0,
+      14.7,
+      71.7
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 3,
+     "cut": "leaf",
+     "size_mm": [
+      70.0,
+      12.9,
+      71.7
+     ],
+     "triangles": 288
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/bok_choy.glb",
+    "raw": "pieces/bok_choy.raw.webp",
+    "cooked": "pieces/bok_choy.cooked.webp",
+    "preview": "previews/bok_choy.webp"
+   },
+   "bytes": 75592
+  },
+  {
+   "name": "cabbage",
+   "zh": "包菜",
+   "en": "cabbage",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      50.0,
+      11.7,
+      73.2
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 1,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      50.0,
+      12.3,
+      70.5
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 2,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      50.0,
+      13.6,
+      70.4
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      55.6,
+      8.8,
+      21.4
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "shred",
+     "size_mm": [
+      58.4,
+      8.7,
+      21.4
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/cabbage.glb",
+    "raw": "pieces/cabbage.raw.webp",
+    "cooked": "pieces/cabbage.cooked.webp",
+    "preview": "previews/cabbage.webp"
+   },
+   "bytes": 66244
+  },
+  {
+   "name": "herb",
+   "zh": "香菜/香草叶",
+   "en": "coriander and herb leaves",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf:herb",
+     "size_mm": [
+      18.0,
+      4.0,
+      25.4
+     ],
+     "triangles": 200
+    },
+    {
+     "variant": 1,
+     "cut": "leaf:herb",
+     "size_mm": [
+      18.0,
+      4.4,
+      24.0
+     ],
+     "triangles": 200
+    },
+    {
+     "variant": 2,
+     "cut": "leaf:herb",
+     "size_mm": [
+      18.0,
+      4.9,
+      25.3
+     ],
+     "triangles": 200
+    },
+    {
+     "variant": 3,
+     "cut": "bit",
+     "size_mm": [
+      7.9,
+      0.9,
+      5.3
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 4,
+     "cut": "bit",
+     "size_mm": [
+      7.4,
+      0.9,
+      3.1
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/herb.glb",
+    "raw": "pieces/herb.raw.webp",
+    "cooked": "pieces/herb.cooked.webp",
+    "preview": "previews/herb.webp"
+   },
+   "bytes": 46508
+  },
+  {
+   "name": "laver",
+   "zh": "紫菜/海带",
+   "en": "laver or kelp",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "petal",
+     "size_mm": [
+      48.8,
+      3.3,
+      35.0
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 1,
+     "cut": "petal",
+     "size_mm": [
+      48.2,
+      3.1,
+      33.7
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 2,
+     "cut": "petal:strip",
+     "size_mm": [
+      44.2,
+      1.6,
+      13.1
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 3,
+     "cut": "petal:strip",
+     "size_mm": [
+      45.5,
+      1.7,
+      13.6
+     ],
+     "triangles": 192
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/laver.glb",
+    "raw": "pieces/laver.raw.webp",
+    "cooked": "pieces/laver.cooked.webp",
+    "preview": "previews/laver.webp"
+   },
+   "bytes": 34342
+  },
+  {
+   "name": "lettuce",
+   "zh": "生菜",
+   "en": "lettuce",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      60.0,
+      15.1,
+      94.6
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 1,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      60.0,
+      17.0,
+      91.1
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 2,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      60.0,
+      18.0,
+      91.8
+     ],
+     "triangles": 288
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/lettuce.glb",
+    "raw": "pieces/lettuce.raw.webp",
+    "cooked": "pieces/lettuce.cooked.webp",
+    "preview": "previews/lettuce.webp"
+   },
+   "bytes": 48036
+  },
+  {
+   "name": "napa_cabbage",
+   "zh": "白菜",
+   "en": "napa cabbage",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      60.0,
+      11.9,
+      80.8
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 1,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      60.0,
+      14.9,
+      77.9
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 2,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      60.0,
+      18.4,
+      63.5
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      67.9,
+      10.5,
+      25.5
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/napa_cabbage.glb",
+    "raw": "pieces/napa_cabbage.raw.webp",
+    "cooked": "pieces/napa_cabbage.cooked.webp",
+    "preview": "previews/napa_cabbage.webp"
+   },
+   "bytes": 60586
+  },
+  {
+   "name": "pickled_greens",
+   "zh": "酸菜/梅菜",
+   "en": "pickled greens",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      45.0,
+      10.1,
+      55.7
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 1,
+     "cut": "leaf:crinkle",
+     "size_mm": [
+      45.0,
+      10.9,
+      53.7
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 2,
+     "cut": "shred",
+     "size_mm": [
+      49.3,
+      7.8,
+      17.3
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      50.0,
+      7.9,
+      19.4
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pickled_greens.glb",
+    "raw": "pieces/pickled_greens.raw.webp",
+    "cooked": "pieces/pickled_greens.cooked.webp",
+    "preview": "previews/pickled_greens.webp"
+   },
+   "bytes": 37038
+  },
+  {
+   "name": "spinach",
+   "zh": "菠菜",
+   "en": "spinach",
+   "category": "leafy",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf",
+     "size_mm": [
+      60.0,
+      13.3,
+      54.4
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 1,
+     "cut": "leaf",
+     "size_mm": [
+      60.0,
+      14.1,
+      54.4
+     ],
+     "triangles": 288
+    },
+    {
+     "variant": 2,
+     "cut": "leaf",
+     "size_mm": [
+      60.0,
+      11.8,
+      54.4
+     ],
+     "triangles": 288
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/spinach.glb",
+    "raw": "pieces/spinach.raw.webp",
+    "cooked": "pieces/spinach.cooked.webp",
+    "preview": "previews/spinach.webp"
+   },
+   "bytes": 58414
+  },
+  {
+   "name": "button_mushroom",
+   "zh": "口蘑",
+   "en": "button mushroom",
+   "category": "mushroom",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "cap",
+     "size_mm": [
+      30.0,
+      17.8,
+      30.0
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 1,
+     "cut": "cap",
+     "size_mm": [
+      30.0,
+      17.8,
+      30.0
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 2,
+     "cut": "slice:irreg",
+     "size_mm": [
+      30.0,
+      5.3,
+      32.3
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:irreg",
+     "size_mm": [
+      31.2,
+      4.2,
+      31.6
+     ],
+     "triangles": 128
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/button_mushroom.glb",
+    "raw": "pieces/button_mushroom.raw.webp",
+    "cooked": "pieces/button_mushroom.cooked.webp",
+    "preview": "previews/button_mushroom.webp"
+   },
+   "bytes": 44726
+  },
+  {
+   "name": "enoki",
+   "zh": "金针菇",
+   "en": "enoki",
+   "category": "mushroom",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "strand:head",
+     "size_mm": [
+      62.7,
+      7.2,
+      19.5
+     ],
+     "triangles": 100
+    },
+    {
+     "variant": 1,
+     "cut": "strand:head",
+     "size_mm": [
+      61.9,
+      6.3,
+      20.7
+     ],
+     "triangles": 100
+    },
+    {
+     "variant": 2,
+     "cut": "strand:head",
+     "size_mm": [
+      61.2,
+      7.2,
+      18.6
+     ],
+     "triangles": 100
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/enoki.glb",
+    "raw": "pieces/enoki.raw.webp",
+    "cooked": "pieces/enoki.cooked.webp",
+    "preview": "previews/enoki.webp"
+   },
+   "bytes": 22982
+  },
+  {
+   "name": "shiitake",
+   "zh": "香菇",
+   "en": "shiitake",
+   "category": "mushroom",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "cap",
+     "size_mm": [
+      36.0,
+      21.3,
+      36.0
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 1,
+     "cut": "cap",
+     "size_mm": [
+      36.0,
+      21.3,
+      36.0
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 2,
+     "cut": "slice:irreg",
+     "size_mm": [
+      36.0,
+      6.4,
+      38.8
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:irreg",
+     "size_mm": [
+      37.5,
+      5.1,
+      37.9
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "dice",
+     "size_mm": [
+      19.7,
+      19.5,
+      18.2
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/shiitake.glb",
+    "raw": "pieces/shiitake.raw.webp",
+    "cooked": "pieces/shiitake.cooked.webp",
+    "preview": "previews/shiitake.webp"
+   },
+   "bytes": 57014
+  },
+  {
+   "name": "wood-ear",
+   "zh": "木耳",
+   "en": "wood ear",
+   "category": "mushroom",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      35.1,
+      9.4,
+      30.6
+     ],
+     "triangles": 960
+    }
+   ],
+   "morphs": [
+    "limp"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/wood-ear.glb",
+    "raw": "pieces/wood-ear.raw.webp",
+    "cooked": "pieces/wood-ear.cooked.webp",
+    "preview": "previews/wood-ear.webp"
+   },
+   "bytes": 46644
+  },
+  {
+   "name": "bay_leaf",
+   "zh": "香叶",
+   "en": "bay leaf",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "leaf:herb",
+     "size_mm": [
+      50.0,
+      10.0,
+      47.0
+     ],
+     "triangles": 200
+    },
+    {
+     "variant": 1,
+     "cut": "leaf:herb",
+     "size_mm": [
+      50.0,
+      11.3,
+      44.5
+     ],
+     "triangles": 200
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/bay_leaf.glb",
+    "raw": "pieces/bay_leaf.raw.webp",
+    "cooked": "pieces/bay_leaf.cooked.webp",
+    "preview": "previews/bay_leaf.webp"
+   },
+   "bytes": 16102
+  },
+  {
+   "name": "black_sesame",
+   "zh": "黑芝麻",
+   "en": "black sesame seed",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.6.3",
+     "size_mm": [
+      2.9,
+      0.9,
+      1.8
+     ],
+     "triangles": 40
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.5.3",
+     "size_mm": [
+      2.9,
+      0.9,
+      1.5
+     ],
+     "triangles": 40
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/black_sesame.glb",
+    "raw": "pieces/black_sesame.raw.webp",
+    "cooked": "pieces/black_sesame.cooked.webp",
+    "preview": "previews/black_sesame.webp"
+   },
+   "bytes": 6120
+  },
+  {
+   "name": "cinnamon",
+   "zh": "桂皮",
+   "en": "cassia bark",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "petal:strip",
+     "size_mm": [
+      59.8,
+      11.1,
+      17.7
+     ],
+     "triangles": 192
+    },
+    {
+     "variant": 1,
+     "cut": "petal:strip",
+     "size_mm": [
+      58.4,
+      11.2,
+      17.6
+     ],
+     "triangles": 192
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/cinnamon.glb",
+    "raw": "pieces/cinnamon.raw.webp",
+    "cooked": "pieces/cinnamon.cooked.webp",
+    "preview": "previews/cinnamon.webp"
+   },
+   "bytes": 13942
+  },
+  {
+   "name": "dried-chilli",
+   "zh": "干辣椒",
+   "en": "dried chilli",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      35.3,
+      5.6,
+      10.7
+     ],
+     "triangles": 528
+    }
+   ],
+   "morphs": [
+    "shrink"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/dried-chilli.glb",
+    "raw": "pieces/dried-chilli.raw.webp",
+    "cooked": "pieces/dried-chilli.cooked.webp",
+    "preview": "previews/dried-chilli.webp"
+   },
+   "bytes": 29816
+  },
+  {
+   "name": "garlic",
+   "zh": "大蒜",
+   "en": "garlic",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.7.6",
+     "size_mm": [
+      18.2,
+      11.3,
+      13.4
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.6.6",
+     "size_mm": [
+      18.2,
+      11.4,
+      11.3
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "slice:oval",
+     "size_mm": [
+      23.6,
+      3.3,
+      15.4
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "slice:oval",
+     "size_mm": [
+      23.6,
+      2.7,
+      15.3
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 4,
+     "cut": "bit",
+     "size_mm": [
+      4.3,
+      0.5,
+      1.8
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 5,
+     "cut": "bit",
+     "size_mm": [
+      4.5,
+      0.5,
+      2.6
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 6,
+     "cut": "bit",
+     "size_mm": [
+      4.6,
+      0.5,
+      2.0
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/garlic.glb",
+    "raw": "pieces/garlic.raw.webp",
+    "cooked": "pieces/garlic.cooked.webp",
+    "preview": "previews/garlic.webp"
+   },
+   "bytes": 38402
+  },
+  {
+   "name": "ginger",
+   "zh": "姜",
+   "en": "ginger",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:irreg",
+     "size_mm": [
+      24.0,
+      3.7,
+      26.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:irreg",
+     "size_mm": [
+      24.0,
+      2.5,
+      25.7
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "shred",
+     "size_mm": [
+      24.6,
+      2.6,
+      4.2
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 3,
+     "cut": "shred",
+     "size_mm": [
+      25.4,
+      2.7,
+      5.8
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 4,
+     "cut": "bit",
+     "size_mm": [
+      4.4,
+      0.5,
+      1.8
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 5,
+     "cut": "bit",
+     "size_mm": [
+      4.7,
+      0.5,
+      2.7
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/ginger.glb",
+    "raw": "pieces/ginger.raw.webp",
+    "cooked": "pieces/ginger.cooked.webp",
+    "preview": "previews/ginger.webp"
+   },
+   "bytes": 39254
+  },
+  {
+   "name": "peppercorn",
+   "zh": "花椒",
+   "en": "Sichuan peppercorn",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.10.9",
+     "size_mm": [
+      4.3,
+      4.0,
+      4.5
+     ],
+     "triangles": 60
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.9.8",
+     "size_mm": [
+      4.3,
+      3.6,
+      4.0
+     ],
+     "triangles": 60
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/peppercorn.glb",
+    "raw": "pieces/peppercorn.raw.webp",
+    "cooked": "pieces/peppercorn.cooked.webp",
+    "preview": "previews/peppercorn.webp"
+   },
+   "bytes": 7400
+  },
+  {
+   "name": "scallion-ring",
+   "zh": "葱花",
+   "en": "chopped scallion",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "default",
+     "size_mm": [
+      4.8,
+      0.6,
+      2.9
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 1,
+     "cut": "default",
+     "size_mm": [
+      4.8,
+      0.6,
+      2.4
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 2,
+     "cut": "default",
+     "size_mm": [
+      2.5,
+      0.5,
+      4.9
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "default",
+     "size_mm": [
+      2.5,
+      0.5,
+      5.6
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 4,
+     "cut": "default",
+     "size_mm": [
+      4.0,
+      0.6,
+      3.0
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 5,
+     "cut": "default",
+     "size_mm": [
+      5.7,
+      1.7,
+      6.2
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "wilt"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/scallion-ring.glb",
+    "raw": "pieces/scallion-ring.raw.webp",
+    "cooked": "pieces/scallion-ring.cooked.webp",
+    "preview": "previews/scallion-ring.webp"
+   },
+   "bytes": 37112
+  },
+  {
+   "name": "sesame",
+   "zh": "芝麻",
+   "en": "sesame seed",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.6.3",
+     "size_mm": [
+      2.9,
+      0.9,
+      1.8
+     ],
+     "triangles": 40
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.5.3",
+     "size_mm": [
+      2.9,
+      0.9,
+      1.5
+     ],
+     "triangles": 40
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/sesame.glb",
+    "raw": "pieces/sesame.raw.webp",
+    "cooked": "pieces/sesame.cooked.webp",
+    "preview": "previews/sesame.webp"
+   },
+   "bytes": 6242
+  },
+  {
+   "name": "star_anise",
+   "zh": "八角",
+   "en": "star anise",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "star",
+     "size_mm": [
+      26.2,
+      7.4,
+      25.7
+     ],
+     "triangles": 300
+    },
+    {
+     "variant": 1,
+     "cut": "star",
+     "size_mm": [
+      26.2,
+      7.4,
+      25.7
+     ],
+     "triangles": 300
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/star_anise.glb",
+    "raw": "pieces/star_anise.raw.webp",
+    "cooked": "pieces/star_anise.cooked.webp",
+    "preview": "previews/star_anise.webp"
+   },
+   "bytes": 25850
+  },
+  {
+   "name": "whole_spice",
+   "zh": "香料",
+   "en": "whole spice (stand-in)",
+   "category": "aromatic & spice",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.7.7",
+     "size_mm": [
+      9.6,
+      6.9,
+      7.1
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.9.8",
+     "size_mm": [
+      9.6,
+      8.0,
+      9.0
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "bit",
+     "size_mm": [
+      11.8,
+      1.2,
+      4.4
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 3,
+     "cut": "bit",
+     "size_mm": [
+      11.0,
+      1.2,
+      7.4
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/whole_spice.glb",
+    "raw": "pieces/whole_spice.raw.webp",
+    "cooked": "pieces/whole_spice.cooked.webp",
+    "preview": "previews/whole_spice.webp"
+   },
+   "bytes": 16040
+  },
+  {
+   "name": "cashew",
+   "zh": "腰果/坚果",
+   "en": "cashew and other nuts",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.5.5",
+     "size_mm": [
+      17.2,
+      8.9,
+      9.1
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.6.5",
+     "size_mm": [
+      17.3,
+      9.0,
+      10.7
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:8.6.6",
+     "size_mm": [
+      13.8,
+      10.8,
+      10.9
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/cashew.glb",
+    "raw": "pieces/cashew.raw.webp",
+    "cooked": "pieces/cashew.cooked.webp",
+    "preview": "previews/cashew.webp"
+   },
+   "bytes": 12638
+  },
+  {
+   "name": "chestnut",
+   "zh": "栗子",
+   "en": "chestnut",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.9.8",
+     "size_mm": [
+      22.9,
+      19.0,
+      21.8
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:9.10.8",
+     "size_mm": [
+      20.7,
+      19.2,
+      23.9
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:10.8.8",
+     "size_mm": [
+      23.0,
+      19.2,
+      19.4
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/chestnut.glb",
+    "raw": "pieces/chestnut.raw.webp",
+    "cooked": "pieces/chestnut.cooked.webp",
+    "preview": "previews/chestnut.webp"
+   },
+   "bytes": 12404
+  },
+  {
+   "name": "goji",
+   "zh": "枸杞",
+   "en": "goji berry",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.4.4",
+     "size_mm": [
+      8.6,
+      3.6,
+      3.6
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.5.4",
+     "size_mm": [
+      8.6,
+      3.6,
+      4.5
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/goji.glb",
+    "raw": "pieces/goji.raw.webp",
+    "cooked": "pieces/goji.cooked.webp",
+    "preview": "previews/goji.webp"
+   },
+   "bytes": 8636
+  },
+  {
+   "name": "lemon",
+   "zh": "柠檬/橙",
+   "en": "lemon or orange",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:round",
+     "size_mm": [
+      42.0,
+      6.2,
+      42.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:round",
+     "size_mm": [
+      42.0,
+      4.1,
+      42.0
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "wedge",
+     "size_mm": [
+      20.5,
+      17.4,
+      42.0
+     ],
+     "triangles": 92
+    },
+    {
+     "variant": 3,
+     "cut": "wedge",
+     "size_mm": [
+      20.5,
+      20.3,
+      42.0
+     ],
+     "triangles": 56
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/lemon.glb",
+    "raw": "pieces/lemon.raw.webp",
+    "cooked": "pieces/lemon.cooked.webp",
+    "preview": "previews/lemon.webp"
+   },
+   "bytes": 30200
+  },
+  {
+   "name": "lotus_seed",
+   "zh": "莲子/白果",
+   "en": "lotus seed",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.9.9",
+     "size_mm": [
+      11.5,
+      10.7,
+      10.9
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.8.9",
+     "size_mm": [
+      11.5,
+      10.8,
+      9.6
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/lotus_seed.glb",
+    "raw": "pieces/lotus_seed.raw.webp",
+    "cooked": "pieces/lotus_seed.cooked.webp",
+    "preview": "previews/lotus_seed.webp"
+   },
+   "bytes": 8380
+  },
+  {
+   "name": "peanut",
+   "zh": "花生",
+   "en": "peanut",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.7.7",
+     "size_mm": [
+      12.4,
+      9.0,
+      9.2
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.6.7",
+     "size_mm": [
+      12.5,
+      9.1,
+      7.8
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:9.7.6",
+     "size_mm": [
+      11.2,
+      7.8,
+      9.2
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/peanut.glb",
+    "raw": "pieces/peanut.raw.webp",
+    "cooked": "pieces/peanut.cooked.webp",
+    "preview": "previews/peanut.webp"
+   },
+   "bytes": 12546
+  },
+  {
+   "name": "pineapple",
+   "zh": "菠萝",
+   "en": "pineapple",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "chunk",
+     "size_mm": [
+      36.5,
+      29.5,
+      32.3
+     ],
+     "triangles": 168
+    },
+    {
+     "variant": 1,
+     "cut": "chunk",
+     "size_mm": [
+      33.3,
+      29.2,
+      32.7
+     ],
+     "triangles": 214
+    },
+    {
+     "variant": 2,
+     "cut": "slice:irreg",
+     "size_mm": [
+      30.0,
+      10.7,
+      32.3
+     ],
+     "triangles": 128
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/pineapple.glb",
+    "raw": "pieces/pineapple.raw.webp",
+    "cooked": "pieces/pineapple.cooked.webp",
+    "preview": "previews/pineapple.webp"
+   },
+   "bytes": 30996
+  },
+  {
+   "name": "raisin",
+   "zh": "葡萄干/桂圆",
+   "en": "raisin",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.6.6",
+     "size_mm": [
+      9.6,
+      5.9,
+      6.1
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:9.7.6",
+     "size_mm": [
+      8.6,
+      6.0,
+      7.0
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/raisin.glb",
+    "raw": "pieces/raisin.raw.webp",
+    "cooked": "pieces/raisin.cooked.webp",
+    "preview": "previews/raisin.webp"
+   },
+   "bytes": 8452
+  },
+  {
+   "name": "red_bean",
+   "zh": "红豆/芸豆",
+   "en": "red bean",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.6.6",
+     "size_mm": [
+      10.5,
+      6.5,
+      6.7
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.7.6",
+     "size_mm": [
+      10.6,
+      6.6,
+      7.7
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/red_bean.glb",
+    "raw": "pieces/red_bean.raw.webp",
+    "cooked": "pieces/red_bean.cooked.webp",
+    "preview": "previews/red_bean.webp"
+   },
+   "bytes": 8568
+  },
+  {
+   "name": "red_date",
+   "zh": "红枣",
+   "en": "red date",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.7.7",
+     "size_mm": [
+      22.9,
+      16.7,
+      17.0
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.6.7",
+     "size_mm": [
+      23.0,
+      16.8,
+      14.3
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/red_date.glb",
+    "raw": "pieces/red_date.raw.webp",
+    "cooked": "pieces/red_date.cooked.webp",
+    "preview": "previews/red_date.webp"
+   },
+   "bytes": 8390
+  },
+  {
+   "name": "strawberry",
+   "zh": "草莓/莓果",
+   "en": "strawberry",
+   "category": "nut, bean & fruit",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:8.8.10",
+     "size_mm": [
+      19.9,
+      25.8,
+      21.0
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:8.7.10",
+     "size_mm": [
+      20.0,
+      26.1,
+      18.1
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "wedge:half",
+     "size_mm": [
+      26.0,
+      12.4,
+      26.0
+     ],
+     "triangles": 104
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/strawberry.glb",
+    "raw": "pieces/strawberry.raw.webp",
+    "cooked": "pieces/strawberry.cooked.webp",
+    "preview": "previews/strawberry.webp"
+   },
+   "bytes": 14548
+  },
+  {
+   "name": "crouton",
+   "zh": "面包丁",
+   "en": "crouton",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "dice",
+     "size_mm": [
+      9.8,
+      10.4,
+      8.6
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 1,
+     "cut": "dice",
+     "size_mm": [
+      9.6,
+      8.9,
+      8.4
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 2,
+     "cut": "dice",
+     "size_mm": [
+      9.2,
+      10.4,
+      10.1
+     ],
+     "triangles": 108
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/crouton.glb",
+    "raw": "pieces/crouton.raw.webp",
+    "cooked": "pieces/crouton.cooked.webp",
+    "preview": "previews/crouton.webp"
+   },
+   "bytes": 16676
+  },
+  {
+   "name": "dumpling",
+   "zh": "饺子",
+   "en": "dumpling",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "whole",
+     "size_mm": [
+      46.0,
+      19.2,
+      20.0
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 1,
+     "cut": "whole",
+     "size_mm": [
+      46.0,
+      19.2,
+      20.0
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 2,
+     "cut": "whole",
+     "size_mm": [
+      46.0,
+      19.2,
+      20.0
+     ],
+     "triangles": 320
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/dumpling.glb",
+    "raw": "pieces/dumpling.raw.webp",
+    "cooked": "pieces/dumpling.cooked.webp",
+    "preview": "previews/dumpling.webp"
+   },
+   "bytes": 33066
+  },
+  {
+   "name": "flat-bread",
+   "zh": "饼/吐司",
+   "en": "flat bread or toast",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "round",
+     "size_mm": [
+      160.0,
+      7.4,
+      152.0
+     ],
+     "triangles": 800
+    },
+    {
+     "variant": 1,
+     "cut": "toast",
+     "size_mm": [
+      96.0,
+      11.0,
+      96.0
+     ],
+     "triangles": 384
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/flat-bread.glb",
+    "raw": "pieces/flat-bread.raw.webp",
+    "cooked": "pieces/flat-bread.cooked.webp",
+    "preview": "previews/flat-bread.webp"
+   },
+   "bytes": 38112
+  },
+  {
+   "name": "noodle-nest",
+   "zh": "面条",
+   "en": "noodles, a nest",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "nest",
+     "size_mm": [
+      95.2,
+      26.9,
+      102.3
+     ],
+     "triangles": 4160
+    },
+    {
+     "variant": 1,
+     "cut": "nest",
+     "size_mm": [
+      105.9,
+      27.0,
+      98.9
+     ],
+     "triangles": 4160
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/noodle-nest.glb",
+    "raw": "pieces/noodle-nest.raw.webp",
+    "cooked": "pieces/noodle-nest.cooked.webp",
+    "preview": "previews/noodle-nest.webp"
+   },
+   "bytes": 387750
+  },
+  {
+   "name": "rice-mound",
+   "zh": "米饭",
+   "en": "cooked rice, a mound",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "mound",
+     "size_mm": [
+      92.3,
+      27.7,
+      92.0
+     ],
+     "triangles": 1280
+    },
+    {
+     "variant": 1,
+     "cut": "bed",
+     "size_mm": [
+      92.0,
+      14.2,
+      90.7
+     ],
+     "triangles": 1280
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/rice-mound.glb",
+    "raw": "pieces/rice-mound.raw.webp",
+    "cooked": "pieces/rice-mound.cooked.webp",
+    "preview": "previews/rice-mound.webp"
+   },
+   "bytes": 82018
+  },
+  {
+   "name": "rice_cake",
+   "zh": "年糕",
+   "en": "rice cake",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "slice:oval",
+     "size_mm": [
+      49.6,
+      8.0,
+      32.4
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 1,
+     "cut": "slice:oval",
+     "size_mm": [
+      49.6,
+      6.3,
+      32.3
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 2,
+     "cut": "slice:oval",
+     "size_mm": [
+      49.6,
+      8.1,
+      32.4
+     ],
+     "triangles": 128
+    },
+    {
+     "variant": 3,
+     "cut": "length",
+     "size_mm": [
+      43.8,
+      14.4,
+      15.9
+     ],
+     "triangles": 96
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/rice_cake.glb",
+    "raw": "pieces/rice_cake.raw.webp",
+    "cooked": "pieces/rice_cake.cooked.webp",
+    "preview": "previews/rice_cake.webp"
+   },
+   "bytes": 28992
+  },
+  {
+   "name": "steamed-bun",
+   "zh": "包子/馒头",
+   "en": "steamed bun",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "bao",
+     "size_mm": [
+      54.0,
+      29.2,
+      54.0
+     ],
+     "triangles": 900
+    },
+    {
+     "variant": 1,
+     "cut": "mantou",
+     "size_mm": [
+      66.0,
+      26.1,
+      44.0
+     ],
+     "triangles": 320
+    },
+    {
+     "variant": 2,
+     "cut": "bao",
+     "size_mm": [
+      54.0,
+      29.2,
+      54.0
+     ],
+     "triangles": 900
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/steamed-bun.glb",
+    "raw": "pieces/steamed-bun.raw.webp",
+    "cooked": "pieces/steamed-bun.cooked.webp",
+    "preview": "previews/steamed-bun.webp"
+   },
+   "bytes": 69176
+  },
+  {
+   "name": "tangyuan",
+   "zh": "汤圆/丸子",
+   "en": "rice ball or meatball",
+   "category": "staple",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "ball:10.10.10",
+     "size_mm": [
+      22.9,
+      23.8,
+      24.2
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 1,
+     "cut": "ball:10.10.9",
+     "size_mm": [
+      23.0,
+      21.7,
+      23.9
+     ],
+     "triangles": 80
+    },
+    {
+     "variant": 2,
+     "cut": "ball:10.9.10",
+     "size_mm": [
+      23.0,
+      24.0,
+      21.8
+     ],
+     "triangles": 80
+    }
+   ],
+   "morphs": [],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/tangyuan.glb",
+    "raw": "pieces/tangyuan.raw.webp",
+    "cooked": "pieces/tangyuan.cooked.webp",
+    "preview": "previews/tangyuan.webp"
+   },
+   "bytes": 11908
+  },
+  {
+   "name": "cheese",
+   "zh": "奶酪",
+   "en": "cheese",
+   "category": "other",
+   "cuts": [
+    {
+     "variant": 0,
+     "cut": "shred",
+     "size_mm": [
+      33.6,
+      3.7,
+      10.8
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 1,
+     "cut": "shred",
+     "size_mm": [
+      32.8,
+      3.7,
+      10.6
+     ],
+     "triangles": 96
+    },
+    {
+     "variant": 2,
+     "cut": "dice",
+     "size_mm": [
+      15.3,
+      17.4,
+      16.9
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 3,
+     "cut": "dice",
+     "size_mm": [
+      15.7,
+      16.8,
+      16.7
+     ],
+     "triangles": 108
+    },
+    {
+     "variant": 4,
+     "cut": "slice:irreg",
+     "size_mm": [
+      30.6,
+      3.6,
+      31.6
+     ],
+     "triangles": 128
+    }
+   ],
+   "morphs": [
+    "cook"
+   ],
+   "layers": [
+    "raw",
+    "cooked"
+   ],
+   "files": {
+    "model": "pieces/cheese.glb",
+    "raw": "pieces/cheese.raw.webp",
+    "cooked": "pieces/cheese.cooked.webp",
+    "preview": "previews/cheese.webp"
+   },
+   "bytes": 33926
+  }
+ ]
+}

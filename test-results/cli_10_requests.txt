@@ -1,0 +1,263 @@
+===== 1: 今天有点累，想吃点暖的，家里有鸡蛋和番茄，二十分钟
+读到的要求：SERV_2 TIME_20 KIND_soup METH_wet CUI_chinese SKILL_easy TASTE_light VES_saucepan HAVE I_egg I_tomato I_scallion I_water I_oil I_sesame_oil I_salt I_starch
+
+写了 16 份，0 份通过安全检查，0 份通过全部检查。
+
+没有找到安全的做法，所以这次不给菜谱。原因：
+  - 没用上：鸡蛋、番茄
+可以试试：多给一些时间、少放几样食材，或者换一种做法（比如炖或蒸）。
+examples/out/dish-e69451.plate.json
+===== 2: 排骨和玉米，炖个汤，四个人
+读到的要求：SERV_4 TIME_90 KIND_soup METH_wet CUI_chinese SKILL_easy TASTE_light VES_stockpot HAVE I_pork_ribs I_corn I_scallion I_ginger I_water I_cooking_wine I_salt
+
+写了 16 份，10 份通过安全检查，7 份通过全部检查。
+
+用料（煮/炖（加水），约 1.3 小时）：
+  水 6000 克
+  排骨 1800 克
+  玉米 300 克
+  姜 40 克
+  料酒 30 克
+  盐 15 克
+  葱 12 克
+
+做法：
+  1. 【汤锅】关火，加水 2000 克，下排骨 1200 克（切成 30 毫米宽条），每 60 秒左右翻一下，下姜 20 克（切成 3 毫米厚片），下葱 12 克（剁碎），加料酒 30 克，开大火，煮 6 分钟。
+  2. 关火，把排骨捞出来控干水，连锅倒进漏勺，留下食材，不停翻炒，开中火，煮 10 秒。
+  3. 下姜 20 克（切成 3 毫米厚片），排骨倒回锅里，煮 60 秒。
+  4. 开大火，加水 4000 克，下玉米 300 克，下排骨 600 克（切成 30 毫米大块），每 60 秒左右翻一下，煮 30 分钟。
+  5. 开小火，盖上盖子，煮 40 分钟。
+  6. 加盐 15 克，不停翻炒，煮 2 分钟。
+  7. 关火，装盘。
+
+模型自己的估计：good，没大问题的把握 100%
+外部检查：not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+这是模型写的做法，可能有错。肉、蛋、豆角一定要熟透；小朋友请和大人一起做。
+想在完整的厨房里动手做、由真正的模拟器检查？去 Morph Class：https://morphclass.com
+
+盘子文件：examples/out/dish-5de789.plate.json
+===== 3: 有五花肉，想吃红烧的，时间不赶
+读到的要求：SERV_2 TIME_90 KIND_braise METH_wet CUI_chinese SKILL_easy TASTE_normal VES_wok HAVE I_pork_belly I_scallion I_ginger I_star_anise I_bay_leaf I_cinnamon I_water I_cooking_wine I_oil I_salt I_rock_sugar I_light_soy_sauce I_dark_soy_sauce
+
+写了 16 份，4 份通过安全检查，2 份通过全部检查。
+
+用料（煮/炖（加水），约 22 分钟）：
+  五花肉 1100 克
+  水 300 克
+  食用油 15 克
+  姜 15 克
+  葱 15 克
+  冰糖 15 克
+  生抽 13 克
+  料酒 12 克
+  盐 3.5 克
+  桂皮 3 克
+  八角 2 克
+  老抽 2 克
+  香叶 0.5 克
+
+做法：
+  1. 【铁锅】开小火，加食用油 15 克，加盐 2.5 克，不停翻炒，煮 3 分钟。
+  2. 下五花肉 500 克（切成 3 毫米厚片，先用生抽 5 克、盐 1 克、料酒 10 克拌匀），每 45 秒左右翻一下，煮 7 分钟。
+  3. 开中火，下姜 15 克（切成 3 毫米厚片），下八角 2 克，下葱 15 克（剁碎），下香叶 0.5 克，加料酒 2.5 克，加冰糖 15 克，加生抽 8 克，加老抽 2 克，加热水 300 克，开大火，每 60 秒左右翻一下，煮 60 秒。
+  4. 下桂皮 3 克（切成 3 毫米小丁），开中火，煮 60 秒。
+  5. 下五花肉 600 克（切成 3 毫米厚片），不停翻炒，煮 10 分钟。
+  6. 关火，装盘。
+
+模型自己的估计：crowded，没大问题的把握 100%
+外部检查：not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+这是模型写的做法，可能有错。肉、蛋、豆角一定要熟透；小朋友请和大人一起做。
+想在完整的厨房里动手做、由真正的模拟器检查？去 Morph Class：https://morphclass.com
+
+盘子文件：examples/out/dish-e60768.plate.json
+===== 4: 给孩子做个蒸蛋，要嫩
+读到的要求：SERV_2 TIME_20 KIND_steam METH_steam CUI_chinese SKILL_easy TASTE_light VES_steamer HAVE I_egg I_water I_sesame_oil I_salt I_light_soy_sauce
+
+写了 16 份，11 份通过安全检查，10 份通过全部检查。
+
+用料（蒸，约 14 分钟）：
+  水 600 克
+  鸡蛋 400 克
+  生抽 12 克
+  香油 2 克
+  盐 1 克
+
+做法：
+  1. 【蒸笼】开中大火，加生抽 12 克，加水 600 克，每 60 秒左右翻一下，煮 7 分钟。
+  2. 盖上盖子，下鸡蛋 400 克（打散，先用盐 1 克拌匀，装盘放进蒸笼），不翻动，煮 7 分钟。
+  3. 关火，装盘。
+  4. 最后浇上香油 2 克。
+
+模型自己的估计：good，没大问题的把握 100%
+外部检查：not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+这是模型写的做法，可能有错。肉、蛋、豆角一定要熟透；小朋友请和大人一起做。
+想在完整的厨房里动手做、由真正的模拟器检查？去 Morph Class：https://morphclass.com
+
+盘子文件：examples/out/dish-e1fd92.plate.json
+===== 5: 有面条和青菜，煮一碗热汤面，一个人
+读到的要求：SERV_1 TIME_20 KIND_soup METH_wet CUI_chinese SKILL_easy TASTE_normal VES_saucepan HAVE I_bok_choy I_noodles I_scallion I_water I_lard I_sesame_oil I_salt I_light_soy_sauce
+
+写了 16 份，13 份通过安全检查，12 份通过全部检查。
+
+用料（煮/炖（加水），约 7 分钟）：
+  水 500 克
+  青菜 150 克
+  面条 120 克
+  葱 8 克
+  盐 2 克
+  香油 1 克
+
+做法：
+  1. 【奶锅】开大火，加水 500 克，不翻动，煮 5 分钟。
+  2. 下面条 120 克，下青菜 150 克（切成 2 毫米厚片），煮 2 分钟。
+  3. 把面条捞出来控干水，连锅倒进漏勺，留下食材，关火，装盘。
+  4. 最后浇上盐 2 克，最后浇上香油 1 克，最后撒葱 8 克（剁碎）。
+
+模型自己的估计：good，没大问题的把握 100%
+外部检查：not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+这是模型写的做法，可能有错。肉、蛋、豆角一定要熟透；小朋友请和大人一起做。
+想在完整的厨房里动手做、由真正的模拟器检查？去 Morph Class：https://morphclass.com
+
+盘子文件：examples/out/dish-d52d75.plate.json
+===== 6: 冰箱里只剩土豆和青椒，两个人吃，快一点
+读到的要求：SERV_2 TIME_20 KIND_stir METH_dry CUI_chinese SKILL_easy TASTE_normal VES_wok HAVE I_green_pepper I_potato I_garlic I_dried_chili I_oil I_salt I_light_soy_sauce I_rice_vinegar
+
+写了 16 份，9 份通过安全检查，9 份通过全部检查。
+
+用料（炒/煎（少水），约 14 分钟）：
+  青椒 500 克
+  土豆 300 克
+  食用油 12 克
+  蒜 12 克
+  醋 10 克
+  生抽 8 克
+  盐 4 克
+  干辣椒 3 克
+
+做法：
+  1. 【铁锅】开中火，加醋 10 克，加食用油 12 克，不停翻炒，煮 3 分钟。
+  2. 下干辣椒 3 克（切成 3 毫米小丁），下蒜 12 克（剁碎），煮 20 秒。
+  3. 开中火，下青椒 500 克（切成 4 毫米细丝），下土豆 300 克（切成 2 毫米厚片），煮 11 分钟。
+  4. 加生抽 8 克，加盐 4 克，煮 10 秒。
+  5. 关火，装盘。
+
+模型自己的估计：coldpan，没大问题的把握 100%
+外部检查：not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+这是模型写的做法，可能有错。肉、蛋、豆角一定要熟透；小朋友请和大人一起做。
+想在完整的厨房里动手做、由真正的模拟器检查？去 Morph Class：https://morphclass.com
+
+盘子文件：examples/out/dish-748eb7.plate.json
+===== 7: I have salmon and asparagus, something light for two, 30 minutes
+Read as: SERV_2 TIME_30 KIND_other METH_dry CUI_other_western SKILL_easy TASTE_light VES_nonstick HAVE I_fish_fillet I_green_bean I_garlic I_oil I_olive_oil I_butter I_salt I_black_pepper I_lemon_juice
+  swapped: salmon -> fish_fillet (closest fish option, pan-sears the same way)
+  swapped: asparagus -> green_bean (similar crisp green vegetable, cooks similarly)
+
+16 versions written, 0 passed the safety checks, 0 passed every check.
+
+No safe version was found, so there is no recipe this time. Why:
+  - safety: the model expects it raw or unsafe
+You could try: more time, fewer ingredients, or another kind of dish (a braise or a steamed dish).
+examples/out/i-have-salmon-and-aspara-c48b17.plate.json
+===== 8: Beef and broccoli stir-fry, not too salty, for two
+Read as: SERV_2 TIME_30 KIND_stir METH_dry CUI_chinese SKILL_easy TASTE_light VES_wok HAVE I_beef I_broccoli I_garlic I_ginger I_water I_cooking_wine I_oil I_salt I_sugar I_light_soy_sauce I_oyster_sauce I_starch
+
+16 versions written, 10 passed the safety checks, 1 passed every check.
+
+Ingredients (dry heat (little water), about 8 min):
+  beef 425 g
+  broccoli 400 g
+  light soy sauce 25 g
+  garlic 25 g
+  cooking oil 21 g
+  starch 20 g
+  water 15 g
+  sugar 10 g
+  ginger 8 g
+  Chinese cooking wine 6 g
+  oyster sauce 6 g
+  salt 3 g
+
+Steps:
+  1. [wok] Heat on high, add 6 g Chinese cooking wine, add 15 g water, add 15 g cooking oil, stir constantly, cook 45 s.
+  2. Add 15 g beef (sliced 3 mm thick; mixed first with 25 g light soy sauce, 20 g starch, 6 g cooking oil), cook 45 s.
+  3. Lift out the beef and set aside, add 80 g beef (sliced 3 mm thick), cook 45 s.
+  4. Lift out the beef and set aside, add 80 g beef (sliced 3 mm thick), cook 45 s.
+  5. Return the beef to the pan, return the beef to the pan, lift out the beef and set aside, add 250 g beef (sliced 3 mm thick), cook 45 s.
+  6. Return the beef to the pan, add 400 g broccoli (shredded (3 mm)), turn off the heat, lift out the broccoli and set aside, heat on medium, cook 2 min.
+  7. Add 25 g garlic (minced), add 8 g ginger (diced (3 mm)), cook 60 s.
+  8. Add 10 g sugar, add 3 g salt, add 6 g oyster sauce, cook 60 s.
+  9. Turn off the heat, serve.
+
+The model's own guess: crowded, confidence nothing serious goes wrong 100%
+Hosted check: not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+A model wrote this; it can be wrong. Cook meat, eggs and beans through; children should cook with an adult.
+To cook in the full kitchen, with the real simulator checking your cooking: Morph Class, https://morphclass.com
+
+Plate file: examples/out/beef-and-broccoli-stir-f-edd836.plate.json
+===== 9: Quick dinner for one: eggs, spinach, garlic. Ten minutes.
+Read as: SERV_1 TIME_10 KIND_stir METH_dry CUI_chinese SKILL_easy TASTE_normal VES_wok HAVE I_egg I_spinach I_garlic I_oil I_salt
+
+16 versions written, 13 passed the safety checks, 7 passed every check.
+
+Ingredients (dry heat (little water), about 4 min):
+  spinach 200 g
+  egg 120 g
+  cooking oil 50 g
+  garlic 4 g
+  salt 2 g
+
+Steps:
+  1. [wok] Heat on high, add 50 g cooking oil, stir constantly, cook 60 s.
+  2. Add 200 g spinach (sliced 5 mm thick), add 120 g egg (cracked in whole; mixed first with 2 g salt), heat on medium, stir every 45 s or so, cook 45 s.
+  3. Stir constantly, cook 3 min.
+  4. Turn off the heat, serve.
+  5. Garnish with 4 g garlic (minced).
+
+The model's own guess: good, confidence nothing serious goes wrong 100%
+Hosted check: not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+A model wrote this; it can be wrong. Cook meat, eggs and beans through; children should cook with an adult.
+To cook in the full kitchen, with the real simulator checking your cooking: Morph Class, https://morphclass.com
+
+Plate file: examples/out/quick-dinner-for-one-egg-b7e21b.plate.json
+===== 10: Chicken thighs and mushrooms, something warm, I have an hour
+Read as: SERV_2 TIME_60 KIND_braise METH_wet CUI_chinese SKILL_easy TASTE_normal VES_wok HAVE I_chicken_thigh I_mushroom I_scallion I_garlic I_ginger I_water I_cooking_wine I_oil I_salt I_sugar I_light_soy_sauce I_dark_soy_sauce I_oyster_sauce
+
+16 versions written, 3 passed the safety checks, 2 passed every check.
+
+Ingredients (simmered in liquid, about 42 min):
+  chicken thigh 1000 g
+  water 530 g
+  cooking oil 200 g
+  light soy sauce 27 g
+  garlic 10 g
+  Chinese cooking wine 10 g
+  mushrooms 10 g
+  oyster sauce 6 g
+  sugar 5 g
+  ginger 4 g
+  scallion 4 g
+  dark soy sauce 3 g
+  salt 2 g
+
+Steps:
+  1. [wok] Heat on medium, add 200 g cooking oil, stir constantly, cook 60 s.
+  2. Add 4 g ginger (shredded (3 mm)), add 4 g scallion (diced (3 mm)), add 10 g garlic (minced), cook 10 s.
+  3. Add 1000 g chicken thigh (cut in 30 mm chunks; mixed first with 10 g Chinese cooking wine, 12 g light soy sauce, 2 g salt, 3 g dark soy sauce, 6 g oyster sauce, 5 g sugar, 30 g water), add 10 g mushrooms (minced), cook 60 s.
+  4. Add 15 g light soy sauce, add 500 g water, stir every 60 s or so, cook 30 min.
+  5. Heat on low, stir constantly, cook 10 min.
+  6. Turn off the heat, serve.
+
+The model's own guess: crowded, confidence nothing serious goes wrong 100%
+Hosted check: not configured: no hosted checker is set up; the kit chose with the model and open checks only
+
+A model wrote this; it can be wrong. Cook meat, eggs and beans through; children should cook with an adult.
+To cook in the full kitchen, with the real simulator checking your cooking: Morph Class, https://morphclass.com
+
+Plate file: examples/out/chicken-thighs-and-mushr-be0537.plate.json

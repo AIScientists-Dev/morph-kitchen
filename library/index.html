@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morph Kitchen food pieces</title>
+<meta name="description" content="115 open low-poly 3D food pieces with cut variants, raw and cooked colour layers and cooking shape changes, shown on a turntable with sliders from raw to burnt.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #ece9e0; --panel: #f4f1ea; --ink: #1c1a15; --muted: #6b665a; --line: #d3cdbf; --accent: #2f8f57;
+    --sans: 'IBM Plex Sans', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', system-ui, sans-serif; --mono: 'IBM Plex Mono', 'PingFang SC', 'Noto Sans CJK SC', ui-monospace, monospace; }
+  * { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+  header, footer { padding: 14px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; font: 500 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); border-bottom: 0; text-transform: none; letter-spacing: 0; font: 13px/1.6 var(--sans); display: block; }
+  a { color: var(--accent); }
+  main { max-width: 1240px; margin: 0 auto; padding: 20px; }
+  .intro { max-width: 760px; margin: 0 0 18px; } h1 { font-size: 22px; margin: 0 0 6px; }
+  .stage { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, 1fr); gap: 20px; }
+  #view { width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--line); background: #e6e0d2; }
+  .controls label { display: grid; grid-template-columns: 110px 1fr 40px; align-items: center; gap: 8px; font: 12px var(--mono); color: var(--muted); margin: 6px 0; }
+  .controls input[type=range] { width: 100%; accent-color: var(--accent); } .controls select { font: inherit; padding: 4px; background: var(--panel); border: 1px solid var(--line); }
+  .controls h2 { font-size: 18px; margin: 0; } .controls .zh { color: var(--muted); margin-bottom: 8px; } .meta { font: 12px/1.6 var(--mono); color: var(--muted); margin: 8px 0; }
+  button { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; background: var(--ink); color: var(--bg); border: 0; padding: 10px 14px; cursor: pointer; margin: 10px 8px 0 0; }
+  button.secondary { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 26px 0 12px; } .chips button { margin: 0; padding: 6px 10px; background: transparent; color: var(--ink); border: 1px solid var(--line); }
+  .chips button.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+  .card { border: 1px solid var(--line); background: var(--panel); padding: 6px; cursor: pointer; text-align: center; font-size: 13px; transition: border-color .15s ease; }
+  .card:hover, .card.on { border-color: var(--ink); } .card img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: #e6e0d2; } .card small { color: var(--muted); display: block; }
+  body.shot header, body.shot footer, body.shot .intro, body.shot .controls, body.shot .chips, body.shot .grid { display: none; }
+  body.shot main { padding: 0; max-width: none; } body.shot .stage { display: block; } body.shot #view { border: 0; }
+  @media (max-width: 800px) { .stage { grid-template-columns: 1fr; } main { padding: 16px; } }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+</head>
+<body>
+<header><span>Morph Kitchen · 魔幻厨房 · food pieces / 食材模型</span><span id="count"></span></header>
+<main>
+  <div class="intro"><h1>Open 3D food pieces that change as they cook</h1>
+    <p>Low-poly pieces with their cut variants, an uncooked and a cooked colour layer, and shape changes such as slumping, shrinking and wilting. Pick one, drag to turn it, and move the sliders from raw to cooked to burnt. Each one downloads as a .glb that opens in Blender.<br>低多边形食材模型：每种有几种切法、生熟两层颜色，以及塌、缩、蔫等形变。拖动可以转动，滑块从生调到熟再到焦，可以下载 .glb。</p></div>
+  <div class="stage">
+    <div id="view"></div>
+    <div class="controls">
+      <h2 id="pname">…</h2><div class="zh" id="pzh"></div>
+      <label>cut 切法 <select id="variant"></select><span></span></label>
+      <div id="sliders"></div><div id="morphs"></div>
+      <label>sauce colour <input type="color" id="sauceColor" value="#8a3a14"><span></span></label>
+      <div class="meta" id="meta"></div>
+      <button id="glb">Download .glb</button><button id="play" class="secondary">Raw → cooked → burnt</button><button id="reset" class="secondary">Reset</button>
+    </div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<footer>
+  <p id="credit"></p>
+  <p>These pieces come from the kitchen in <a id="mc" href="#">Morph Class</a>, where you cook step by step and a full cooking simulator checks every move. 这些模型来自 Morph Class 的厨房课：一步步动手做，完整的烹饪模拟器检查每一步。</p>
+</footer>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import { openLibrary } from './pieces.js';
+import { setState, bakedMaterial } from './state-material.js';
+import { MORPH_CLASS } from '../js/site.js';
+
+const $ = (id) => document.getElementById(id), q = new URLSearchParams(location.search), shot = q.get('shot');
+if (shot) document.body.classList.add('shot');
+document.getElementById('mc').href = MORPH_CLASS;
+const lib = await openLibrary('./'), pieces = lib.catalog.pieces;
+$('count').textContent = `${pieces.length} pieces · ${pieces.reduce((s, p) => s + p.cuts.length, 0)} cut variants`;
+fetch('LICENSE').then((r) => r.text()).then((t) => { $('credit').innerHTML = `Food pieces: <b>Morph Kitchen</b> by MorphMind (<a href="${MORPH_CLASS}">${MORPH_CLASS.replace('https://', '')}</a>). Licence: ${t.split('\n')[0].replace(/[<>]/g, '')}. When you use them, please credit “Morph Kitchen by MorphMind” with a link.`; });
+
+// ---- the stage ----
+const view = $('view'), W = shot === 'strip' ? 1500 : view.clientWidth || 800, H = shot === 'strip' ? 360 : shot === 'preview' ? W : view.clientHeight || 600;
+if (shot === 'preview') { view.style.width = view.style.height = '512px'; }
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1));
+const size = () => (shot === 'preview' ? [512, 512] : shot === 'strip' ? [1500, 360] : [view.clientWidth, view.clientHeight]);
+renderer.setSize(...size()); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.shadowMap.enabled = true; view.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#e6e0d2'); scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.6;
+const sun = new THREE.DirectionalLight('#fff4e6', 2.0); sun.position.set(0.3, 0.6, 0.25); sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, { left: -0.15, right: 0.15, top: 0.15, bottom: -0.15 }); scene.add(sun);
+scene.add(new THREE.HemisphereLight('#fffaf0', '#8a7560', 0.5));
+const ground = new THREE.Mesh(new THREE.CircleGeometry(0.5, 48), new THREE.ShadowMaterial({ opacity: 0.18 })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+const camera = new THREE.PerspectiveCamera(30, size()[0] / size()[1], 0.002, 5), controls = new OrbitControls(camera, renderer.domElement); controls.enableDamping = true; controls.autoRotate = !shot; controls.autoRotateSpeed = 1.6;
+const turn = new THREE.Group(); scene.add(turn);
+const SL = [['doneness', '熟度', 0], ['browning', '上色', 0], ['char', '焦黑', 0], ['sauce', '酱汁', 0], ['gloss', '光泽', 0.3]];
+let current = null, state = {}, morphs = {};
+function frame(obj) {
+  const box = new THREE.Box3().setFromObject(obj), s = box.getSize(new THREE.Vector3()), c = box.getCenter(new THREE.Vector3()), r = Math.max(s.x, s.y, s.z, 0.004);
+  controls.target.copy(c); camera.position.set(c.x, c.y + r * 1.1, c.z + r * 2.4); camera.near = r / 50; camera.far = r * 50; camera.updateProjectionMatrix(); controls.update();
+  sun.shadow.camera.left = sun.shadow.camera.bottom = -r * 2; sun.shadow.camera.right = sun.shadow.camera.top = r * 2; sun.shadow.camera.updateProjectionMatrix();
+}
+async function show(name, variant = 0, keep = false) {
+  const info = lib.byName[name]; if (!keep) { state = Object.fromEntries(SL.map(([k, , d]) => [k, d])); state.sauceColor = $('sauceColor').value; morphs = Object.fromEntries(info.morphs.map((m) => [m, 0])); }
+  turn.clear(); current = await lib.mesh(name, { variant, state, morphs }); turn.add(current); frame(current);
+  $('pname').textContent = info.en; $('pzh').textContent = info.zh + ' · ' + info.category;
+  $('variant').innerHTML = info.cuts.map((c) => `<option value="${c.variant}" ${c.variant === variant ? 'selected' : ''}>${c.cut} · ${c.size_mm.join(' × ')} mm</option>`).join('');
+  $('sliders').innerHTML = SL.map(([k, zh]) => `<label>${k} ${zh}<input type="range" min="0" max="1" step="0.01" data-k="${k}" value="${state[k]}"><span>${(+state[k]).toFixed(2)}</span></label>`).join('');
+  $('morphs').innerHTML = info.morphs.map((m) => `<label>shape: ${m}<input type="range" min="0" max="1" step="0.01" data-m="${m}" value="${morphs[m]}"><span>${(+morphs[m]).toFixed(2)}</span></label>`).join('');
+  const c = info.cuts[variant]; $('meta').textContent = `${c.triangles} triangles · layers: ${info.layers.join(', ')} · shape changes: ${info.morphs.join(', ') || 'none'} · ${Math.round(info.bytes / 1024)} KB`;
+  document.querySelectorAll('.card').forEach((el) => el.classList.toggle('on', el.dataset.name === name));
+  history.replaceState(null, '', shot ? location.search : '?piece=' + name);
+}
+function apply() {
+  setState(current.material, state);
+  const p = lib.byName[current.name]; lib.load(current.name).then((d) => { for (const [k, x] of Object.entries(morphs)) if (k in d.targets) current.morphTargetInfluences[d.targets[k]] = x; });
+}
+$('sliders').addEventListener('input', (e) => { const k = e.target.dataset.k; if (!k) return; state[k] = +e.target.value; e.target.nextElementSibling.textContent = (+e.target.value).toFixed(2); apply(); });
+$('morphs').addEventListener('input', (e) => { const m = e.target.dataset.m; if (!m) return; morphs[m] = +e.target.value; e.target.nextElementSibling.textContent = (+e.target.value).toFixed(2); apply(); });
+$('sauceColor').addEventListener('input', (e) => { state.sauceColor = e.target.value; apply(); });
+$('variant').addEventListener('change', (e) => show(current.name, +e.target.value, true));
+$('reset').onclick = () => show(current.name, 0);
+// a cooking run: raw, cooked, browned, burnt (morph targets follow doneness)
+const bendFor = (m, st) => (['cook', 'limp', 'wilt', 'slump', 'curl'].includes(m) ? Math.min(1, st.doneness * 0.9) : ['shrink', 'dry'].includes(m) ? Math.max(0, st.browning - 0.3) : 0);
+const RUN = [[0, 0, 0, 0.35], [0.5, 0.05, 0, 0.4], [1, 0.25, 0, 0.5], [1, 0.75, 0.1, 0.45], [1, 1, 0.85, 0.25]];
+const stateAt = (t) => { const i = Math.min(RUN.length - 2, Math.floor(t * (RUN.length - 1))), f = t * (RUN.length - 1) - i, a = RUN[i], b = RUN[i + 1], v = a.map((x, j) => x + (b[j] - x) * f); return { doneness: v[0], browning: v[1], char: v[2], gloss: v[3] }; };
+$('play').onclick = () => { const t0 = performance.now(); const step = () => { const t = Math.min(1, (performance.now() - t0) / 4000); Object.assign(state, stateAt(t)); for (const m in morphs) morphs[m] = bendFor(m, state); apply(); document.querySelectorAll('#sliders input').forEach((el) => { el.value = state[el.dataset.k]; el.nextElementSibling.textContent = (+el.value).toFixed(2); }); if (t < 1) requestAnimationFrame(step); }; step(); };
+$('glb').onclick = async () => {
+  const m = current.clone(); m.material = bakedMaterial(current.material); m.morphTargetInfluences = [...current.morphTargetInfluences];
+  const buf = await new GLTFExporter().parseAsync(m, { binary: true }), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([buf], { type: 'model/gltf-binary' })); a.download = `${current.name}.glb`; a.click();
+};
+window.exportCurrent = async () => { const m = current.clone(); m.material = bakedMaterial(current.material); return new Uint8Array(await new GLTFExporter().parseAsync(m, { binary: true })); };
+
+// ---- the grid ----
+const cats = ['all', ...lib.catalog.categories]; let cat = 'all';
+$('chips').innerHTML = cats.map((c) => `<button data-c="${c}" class="${c === 'all' ? 'on' : ''}">${c}</button>`).join('');
+$('chips').onclick = (e) => { const c = e.target.dataset.c; if (!c) return; cat = c; document.querySelectorAll('#chips button').forEach((b) => b.classList.toggle('on', b.dataset.c === c)); grid(); };
+function grid() { $('grid').innerHTML = pieces.filter((p) => cat === 'all' || p.category === cat).map((p) => `<div class="card" data-name="${p.name}"><img loading="lazy" src="${p.files.preview}" alt="${p.en}"><div>${p.en}</div><small>${p.zh}</small></div>`).join(''); }
+$('grid').onclick = (e) => { const el = e.target.closest('.card'); if (el) { show(el.dataset.name); window.scrollTo({ top: 0, behavior: 'smooth' }); } };
+grid();
+
+// ---- render loop, and two modes for making pictures: ?shot=preview&piece=x (one cooked piece) and ?shot=strip&piece=x (raw to burnt) ----
+const loop = () => { controls.update(); renderer.render(scene, camera); requestAnimationFrame(loop); };
+const first = q.get('piece') && lib.byName[q.get('piece')] ? q.get('piece') : 'tomato-wedge';
+if (shot === 'strip') {
+  const info = lib.byName[first], steps = [0, 0.3, 0.55, 0.8, 1], group = new THREE.Group(); let x = 0;
+  for (const t of steps) { const st = { ...stateAt(t), sauce: 0, sauceColor: '#8a3a14' }, m = await lib.mesh(first, { variant: +(q.get('variant') || 0), state: st, morphs: Object.fromEntries(info.morphs.map((n) => [n, bendFor(n, st)])) });
+    const s = new THREE.Box3().setFromObject(m).getSize(new THREE.Vector3()); m.position.x = x; x += Math.max(s.x, s.z) * 1.4; m.rotation.y = 0.5; group.add(m); }
+  { const c0 = new THREE.Box3().setFromObject(group).getCenter(new THREE.Vector3()); group.position.x = -c0.x; group.position.z = -c0.z; }
+  scene.add(group); current = group.children[0];
+  const box = new THREE.Box3().setFromObject(group), c = box.getCenter(new THREE.Vector3()), s = box.getSize(new THREE.Vector3()); camera.aspect = 1500 / 360; camera.fov = 22; camera.updateProjectionMatrix();
+  controls.target.copy(c); camera.position.set(c.x, c.y + s.x * 0.3, c.z + s.x * 0.95); controls.update(); sun.shadow.camera.left = sun.shadow.camera.bottom = -s.x; sun.shadow.camera.right = sun.shadow.camera.top = s.x; sun.shadow.camera.updateProjectionMatrix();
+} else {
+  await show(first, +(q.get('variant') || 0));
+  if (shot === 'preview') { Object.assign(state, { doneness: 0.85, browning: 0.15, gloss: 0.45 }); apply(); camera.aspect = 1; camera.updateProjectionMatrix(); frame(current); }
+}
+loop(); window.READY = true;
+</script>
+</body>
+</html>

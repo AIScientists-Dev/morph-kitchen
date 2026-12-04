@@ -1,0 +1,22 @@
+{
+  "_note": "What the model's outcome tokens mean, in plain words. Each is a small ordered scale; the exact cut points are not published. Read them as 'more' or 'less', not as measurements.",
+  "verdict": "the single most important thing about the dish, e.g. good, raw, burnt, toosalty (see faults below)",
+  "severity": {"0": "fine", "1": "a small flaw", "2": "a real fault: do not serve as is", "3": "a serious fault (for example unsafe or nothing on the plate)"},
+  "done": {"range": [0, 7], "meaning": "how far an ingredient has cooked, from 0 (raw) to 7 (cooked far past done, soft or dry). Meat that must be fully cooked usually sits at the top of the scale."},
+  "brown": {"range": [0, 6], "meaning": "browning, from 0 (none) through golden (2-3) and deep brown (4-5) to 6 (burnt)"},
+  "liquid": {"range": [0, 7], "meaning": "how much liquid is on the plate, from 0 (dry) to 7 (a soup)"},
+  "thickness": {"range": [0, 4], "meaning": "how thick the sauce is, from 0 (thin, watery) to 4 (thick, coating)"},
+  "salt": {"range": [0, 5], "meaning": "how salty the dish is, from 0 (unsalted) to 5 (much too salty); 2-3 is ordinary"},
+  "faults": {
+    "good": ["做得好", "turned out well"], "empty": ["盘里什么也没有", "nothing ended up on the plate"], "unsafe": ["可能没熟透，不安全", "may not be cooked enough to be safe"],
+    "raw": ["有东西还生", "something is still raw"], "smoky": ["油冒烟了，有焦糊味", "the oil smoked; it tastes scorched"], "hard": ["太硬", "too hard"], "firm": ["偏硬", "a bit too firm"],
+    "old": ["炒老了", "overcooked and tough"], "mushy": ["太烂", "too mushy"], "tough": ["嚼不动", "tough to chew"], "browned": ["颜色太深", "browned more than meant"],
+    "bitter": ["发苦", "turned bitter"], "greasy": ["太油腻", "greasy"], "stuck": ["粘锅了", "stuck to the pan"], "watery": ["出水太多", "too watery"],
+    "sheet": ["蛋结成了一整片", "the egg set in one sheet instead of curds"], "unbeaten": ["蛋没打散", "the egg was not beaten"], "gluey": ["发黏", "gluey"],
+    "unthickened": ["汁没收浓", "the sauce did not thicken"], "pot": ["东西还留在锅里", "food was left in the pot"], "soupy": ["汤水太多", "too soupy"], "thin": ["汁太稀", "the sauce is too thin"],
+    "reduced": ["汤收得太干", "the liquid boiled away too far"], "dry": ["太干", "too dry"], "toosalty": ["太咸了", "far too salty"], "salty": ["偏咸", "a bit salty"],
+    "bland": ["太淡", "bland"], "sweet": ["偏甜", "on the sweet side"], "peppery": ["太辣或胡椒太多", "too peppery"], "oily": ["油太多", "too much oil"],
+    "coldpan": ["锅没热就下了料", "food went into a cold pan"], "crowded": ["锅里太挤", "the pan was too crowded"], "pocked": ["表面有很多小孔", "the surface is pitted"],
+    "apart": ["散了", "fell apart"], "soaked": ["吸了太多油", "soaked with oil"], "burnt": ["烧焦了", "burnt"]
+  }
+}

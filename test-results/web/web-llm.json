@@ -1,0 +1,18 @@
+[
+ {
+  "request": "今天有点累，想吃点暖的，家里有鸡蛋和番茄，二十分钟",
+  "tags": "SERV_2 TIME_20 KIND_soup METH_wet CUI_chinese SKILL_easy TASTE_light VES_saucepan HAVE I_egg I_tomato I_scallion I_water I_oil I_sesame_oil I_salt I_white_pepper I_starch",
+  "passed": true,
+  "candidates_passed": 4,
+  "seconds": 4.6,
+  "usage": [
+   {
+    "input": 39,
+    "output": 125,
+    "cache_read": 0,
+    "cache_write": 4614
+   }
+  ],
+  "key_field_cleared": true
+ }
+]

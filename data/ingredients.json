@@ -1,0 +1,1962 @@
+{
+"egg": {
+"zh": "鸡蛋",
+"en": "egg",
+"type": "food",
+"main": true,
+"safety_group": "egg",
+"keywords": [
+"蛋",
+"鸡蛋",
+"eggs",
+"egg",
+"炒蛋",
+"蛋花",
+"scrambled",
+"omelette",
+"煎蛋",
+"荷包蛋"
+]
+},
+"egg_custard": {
+"zh": "蛋液（蒸蛋用）",
+"en": "beaten egg for custard",
+"type": "food",
+"main": true,
+"safety_group": "egg",
+"keywords": []
+},
+"whole_egg": {
+"zh": "整个鸡蛋",
+"en": "whole egg",
+"type": "food",
+"main": true,
+"safety_group": "egg",
+"keywords": []
+},
+"beef_steak": {
+"zh": "牛排",
+"en": "beef steak",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"牛排",
+"steak"
+]
+},
+"quail_egg": {
+"zh": "鹌鹑蛋",
+"en": "quail eggs",
+"type": "food",
+"main": true,
+"safety_group": "egg",
+"keywords": [
+"鹌鹑蛋",
+"quail"
+]
+},
+"century_egg": {
+"zh": "皮蛋",
+"en": "century egg",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"皮蛋",
+"松花蛋",
+"century"
+]
+},
+"pork": {
+"zh": "猪肉",
+"en": "pork",
+"type": "food",
+"main": true,
+"safety_group": "pork",
+"keywords": [
+"猪肉",
+"肉片",
+"肉丝",
+"pork"
+]
+},
+"pork_tenderloin": {
+"zh": "猪里脊",
+"en": "pork loin",
+"type": "food",
+"main": true,
+"safety_group": "pork",
+"keywords": [
+"里脊",
+"tenderloin"
+]
+},
+"pork_belly": {
+"zh": "五花肉",
+"en": "pork belly",
+"type": "food",
+"main": true,
+"safety_group": "pork",
+"keywords": [
+"五花",
+"红烧肉",
+"belly"
+]
+},
+"pork_ribs": {
+"zh": "排骨",
+"en": "pork ribs",
+"type": "food",
+"main": true,
+"safety_group": "pork",
+"keywords": [
+"排骨",
+"肋排",
+"ribs"
+]
+},
+"pork_mince": {
+"zh": "猪肉末",
+"en": "minced pork",
+"type": "food",
+"main": true,
+"safety_group": "mince",
+"keywords": [
+"肉末",
+"肉馅",
+"猪肉末",
+"pork mince",
+"minced pork",
+"ground pork"
+]
+},
+"cured_pork": {
+"zh": "腊肉",
+"en": "Chinese cured pork",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"腊肉",
+"cured"
+]
+},
+"bacon": {
+"zh": "培根",
+"en": "bacon",
+"type": "food",
+"main": true,
+"safety_group": "pork",
+"keywords": [
+"培根",
+"bacon"
+]
+},
+"beef": {
+"zh": "牛肉",
+"en": "beef",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"牛肉",
+"beef",
+"牛柳"
+]
+},
+"fatty_beef_slices": {
+"zh": "肥牛片",
+"en": "thin-sliced fatty beef",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"肥牛",
+"fatty beef"
+]
+},
+"beef_brisket": {
+"zh": "牛腩",
+"en": "beef brisket",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"牛腩",
+"brisket"
+]
+},
+"beef_shank": {
+"zh": "牛腱子",
+"en": "beef shank",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"牛腱",
+"shank"
+]
+},
+"beef_mince": {
+"zh": "牛肉末",
+"en": "minced beef",
+"type": "food",
+"main": true,
+"safety_group": "mince",
+"keywords": [
+"牛肉末",
+"碎牛肉",
+"ground beef",
+"minced beef",
+"beef mince"
+]
+},
+"lamb": {
+"zh": "羊肉",
+"en": "lamb",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"羊肉",
+"lamb",
+"mutton"
+]
+},
+"chicken_breast": {
+"zh": "鸡胸肉",
+"en": "chicken breast",
+"type": "food",
+"main": true,
+"safety_group": "poultry",
+"keywords": [
+"鸡胸",
+"chicken breast",
+"chicken breasts"
+]
+},
+"chicken_thigh": {
+"zh": "鸡腿肉",
+"en": "chicken thigh",
+"type": "food",
+"main": true,
+"safety_group": "poultry",
+"keywords": [
+"鸡腿",
+"chicken thighs",
+"chicken thigh",
+"thigh",
+"thighs",
+"drumstick"
+]
+},
+"chicken": {
+"zh": "鸡肉",
+"en": "chicken",
+"type": "food",
+"main": true,
+"safety_group": "poultry",
+"keywords": [
+"鸡肉",
+"鸡块",
+"chicken"
+]
+},
+"chicken_wing": {
+"zh": "鸡翅",
+"en": "chicken wings",
+"type": "food",
+"main": true,
+"safety_group": "poultry",
+"keywords": [
+"鸡翅",
+"wings",
+"wing"
+]
+},
+"duck": {
+"zh": "鸭肉",
+"en": "duck",
+"type": "food",
+"main": true,
+"safety_group": "poultry",
+"keywords": [
+"鸭",
+"duck"
+]
+},
+"fish": {
+"zh": "整条鱼",
+"en": "whole fish",
+"type": "food",
+"main": true,
+"safety_group": "seafood",
+"keywords": [
+"鱼",
+"整鱼",
+"鳊鱼",
+"fish"
+]
+},
+"crucian_carp": {
+"zh": "鲫鱼",
+"en": "crucian carp",
+"type": "food",
+"main": true,
+"safety_group": "seafood",
+"keywords": [
+"鲫鱼",
+"carp"
+]
+},
+"fish_fillet": {
+"zh": "鱼片",
+"en": "fish fillet",
+"type": "food",
+"main": true,
+"safety_group": "seafood",
+"keywords": [
+"鱼片",
+"鱼柳",
+"巴沙"
+]
+},
+"shrimp": {
+"zh": "虾仁",
+"en": "shrimp",
+"type": "food",
+"main": true,
+"safety_group": "seafood",
+"keywords": [
+"虾",
+"虾仁",
+"shrimp"
+]
+},
+"dried_shrimp": {
+"zh": "虾皮",
+"en": "dried small shrimp",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"虾皮",
+"虾米"
+]
+},
+"tomato": {
+"zh": "番茄",
+"en": "tomato",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"番茄",
+"西红柿",
+"tomato",
+"tomatoes"
+]
+},
+"cabbage": {
+"zh": "包菜",
+"en": "cabbage",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"包菜",
+"卷心菜",
+"圆白菜",
+"cabbage"
+]
+},
+"bok_choy": {
+"zh": "青菜",
+"en": "bok choy",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"青菜",
+"小白菜",
+"上海青",
+"bok choy"
+]
+},
+"chinese_chive": {
+"zh": "韭菜",
+"en": "Chinese chives",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"韭菜",
+"chives"
+]
+},
+"water_spinach": {
+"zh": "空心菜",
+"en": "water spinach",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"空心菜",
+"water spinach"
+]
+},
+"spinach": {
+"zh": "菠菜",
+"en": "spinach",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"菠菜",
+"spinach"
+]
+},
+"lettuce": {
+"zh": "油麦菜",
+"en": "A-choy lettuce",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"油麦菜",
+"生菜",
+"lettuce"
+]
+},
+"napa_cabbage": {
+"zh": "娃娃菜",
+"en": "napa cabbage",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"娃娃菜",
+"白菜",
+"大白菜",
+"napa"
+]
+},
+"seaweed_laver": {
+"zh": "紫菜",
+"en": "nori",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"紫菜",
+"海苔",
+"nori",
+"seaweed"
+]
+},
+"wood_ear": {
+"zh": "木耳",
+"en": "wood ear mushroom",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"木耳",
+"wood ear"
+]
+},
+"mushroom": {
+"zh": "蘑菇",
+"en": "mushrooms",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"蘑菇",
+"菌菇",
+"mushroom",
+"mushrooms"
+]
+},
+"eggplant": {
+"zh": "茄子",
+"en": "eggplant",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"茄子",
+"eggplant",
+"aubergine"
+]
+},
+"cucumber": {
+"zh": "黄瓜",
+"en": "cucumber",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"黄瓜",
+"cucumber"
+]
+},
+"green_pepper": {
+"zh": "青椒",
+"en": "green pepper",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"青椒",
+"green pepper"
+]
+},
+"bell_pepper": {
+"zh": "彩椒",
+"en": "bell pepper",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"彩椒",
+"红椒",
+"甜椒",
+"bell pepper",
+"red pepper"
+]
+},
+"fresh_chili": {
+"zh": "鲜辣椒",
+"en": "fresh chilli",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"辣椒",
+"尖椒",
+"chilli",
+"chili"
+]
+},
+"millet_chili": {
+"zh": "小米辣",
+"en": "bird's-eye chilli",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"小米辣"
+]
+},
+"onion": {
+"zh": "洋葱",
+"en": "onion",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"洋葱",
+"onion",
+"onions"
+]
+},
+"broccoli": {
+"zh": "西兰花",
+"en": "broccoli",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"西兰花",
+"西蓝花",
+"broccoli"
+]
+},
+"cauliflower": {
+"zh": "花菜",
+"en": "cauliflower",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"花菜",
+"菜花",
+"cauliflower"
+]
+},
+"garlic_scape": {
+"zh": "蒜薹",
+"en": "garlic scapes",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"蒜薹"
+]
+},
+"garlic_sprout": {
+"zh": "蒜苗",
+"en": "garlic sprouts",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"蒜苗"
+]
+},
+"celery": {
+"zh": "芹菜",
+"en": "celery",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"芹菜",
+"celery"
+]
+},
+"green_bean": {
+"zh": "四季豆",
+"en": "green beans",
+"type": "food",
+"main": true,
+"safety_group": "bean",
+"keywords": [
+"四季豆",
+"green beans"
+]
+},
+"long_bean": {
+"zh": "豆角",
+"en": "long beans",
+"type": "food",
+"main": true,
+"safety_group": "bean",
+"keywords": [
+"豆角",
+"长豆角"
+]
+},
+"bean_sprout": {
+"zh": "豆芽",
+"en": "bean sprouts",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"豆芽",
+"bean sprouts"
+]
+},
+"corn": {
+"zh": "玉米",
+"en": "corn",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"玉米",
+"corn"
+]
+},
+"carrot": {
+"zh": "胡萝卜",
+"en": "carrot",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"胡萝卜",
+"carrot",
+"carrots"
+]
+},
+"potato": {
+"zh": "土豆",
+"en": "potato",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"土豆",
+"马铃薯",
+"potato",
+"potatoes"
+]
+},
+"yam": {
+"zh": "山药",
+"en": "Chinese yam",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"山药",
+"yam"
+]
+},
+"pumpkin": {
+"zh": "南瓜",
+"en": "pumpkin",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"南瓜",
+"pumpkin",
+"squash"
+]
+},
+"daikon": {
+"zh": "白萝卜",
+"en": "daikon radish",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"萝卜",
+"白萝卜",
+"daikon",
+"radish"
+]
+},
+"chestnut": {
+"zh": "板栗",
+"en": "chestnuts",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"板栗",
+"栗子",
+"chestnut"
+]
+},
+"lotus_root": {
+"zh": "莲藕",
+"en": "lotus root",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"莲藕",
+"藕",
+"lotus"
+]
+},
+"red_date": {
+"zh": "红枣",
+"en": "red dates",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"红枣",
+"枣",
+"jujube",
+"dates"
+]
+},
+"tofu": {
+"zh": "老豆腐",
+"en": "firm tofu",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"豆腐",
+"老豆腐",
+"tofu"
+]
+},
+"soft_tofu": {
+"zh": "嫩豆腐",
+"en": "silken tofu",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"嫩豆腐",
+"内酯豆腐",
+"silken"
+]
+},
+"tofu_skin": {
+"zh": "腐竹",
+"en": "tofu skin",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"腐竹",
+"豆皮",
+"tofu skin"
+]
+},
+"noodles": {
+"zh": "面条",
+"en": "wheat noodles",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"面",
+"面条",
+"noodles",
+"noodle",
+"汤面",
+"拉面",
+"ramen",
+"udon"
+]
+},
+"pasta": {
+"zh": "意大利面",
+"en": "pasta",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"意面",
+"意大利面",
+"pasta"
+]
+},
+"fresh_noodles": {
+"zh": "鲜面条",
+"en": "fresh noodles",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": []
+},
+"cooked_rice": {
+"zh": "米饭",
+"en": "cooked rice",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"米饭",
+"剩饭",
+"炒饭",
+"rice",
+"fried rice"
+]
+},
+"peanut": {
+"zh": "花生",
+"en": "peanuts",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"花生",
+"peanut",
+"peanuts"
+]
+},
+"cashew": {
+"zh": "腰果",
+"en": "cashews",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"腰果",
+"cashew"
+]
+},
+"sesame_seed": {
+"zh": "芝麻",
+"en": "sesame seeds",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": []
+},
+"dried_radish": {
+"zh": "萝卜干",
+"en": "dried radish",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"萝卜干"
+]
+},
+"pickled_long_bean": {
+"zh": "酸豆角",
+"en": "pickled long beans",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"酸豆角"
+]
+},
+"scallion": {
+"zh": "葱",
+"en": "scallion",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"葱",
+"小葱",
+"葱花",
+"scallion",
+"scallions",
+"spring onion",
+"green onion"
+]
+},
+"leek_scallion": {
+"zh": "大葱",
+"en": "Chinese leek",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"大葱",
+"leek"
+]
+},
+"garlic": {
+"zh": "蒜",
+"en": "garlic",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"蒜",
+"大蒜",
+"蒜蓉",
+"garlic"
+]
+},
+"ginger": {
+"zh": "姜",
+"en": "ginger",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"姜",
+"生姜",
+"ginger"
+]
+},
+"cilantro": {
+"zh": "香菜",
+"en": "coriander leaves",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"香菜",
+"cilantro",
+"coriander"
+]
+},
+"dried_chili": {
+"zh": "干辣椒",
+"en": "dried chillies",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"干辣椒",
+"dried chili"
+]
+},
+"sichuan_pepper": {
+"zh": "花椒",
+"en": "Sichuan pepper",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"花椒",
+"sichuan pepper"
+]
+},
+"star_anise": {
+"zh": "八角",
+"en": "star anise",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"八角",
+"star anise"
+]
+},
+"bay_leaf": {
+"zh": "香叶",
+"en": "bay leaf",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"香叶",
+"bay leaf"
+]
+},
+"clove": {
+"zh": "丁香",
+"en": "cloves",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"丁香",
+"cloves"
+]
+},
+"cinnamon": {
+"zh": "桂皮",
+"en": "cassia bark",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"桂皮",
+"肉桂",
+"cinnamon"
+]
+},
+"xiangguo": {
+"zh": "香果",
+"en": "xiangguo spice fruit",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": []
+},
+"fermented_black_bean": {
+"zh": "豆豉",
+"en": "fermented black beans",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"豆豉",
+"black bean"
+]
+},
+"button_mushroom": {
+"zh": "口蘑",
+"en": "white mushrooms",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"口蘑",
+"白蘑菇",
+"button mushroom"
+]
+},
+"turnip": {
+"zh": "芜菁",
+"en": "turnip",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"turnip"
+]
+},
+"thyme": {
+"zh": "百里香",
+"en": "thyme",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"百里香",
+"thyme"
+]
+},
+"nutmeg": {
+"zh": "肉豆蔻",
+"en": "nutmeg",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"nutmeg"
+]
+},
+"lamb_chop": {
+"zh": "羊排",
+"en": "lamb chops",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"羊排",
+"lamb chop"
+]
+},
+"chicken_mince": {
+"zh": "鸡肉末",
+"en": "minced chicken",
+"type": "food",
+"main": true,
+"safety_group": "mince",
+"keywords": [
+"鸡肉末",
+"ground chicken",
+"chicken mince",
+"minced chicken"
+]
+},
+"choy_sum": {
+"zh": "菜心",
+"en": "choy sum",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"菜心",
+"choy sum"
+]
+},
+"baby_cabbage": {
+"zh": "小白菜",
+"en": "baby cabbage",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": []
+},
+"shiitake": {
+"zh": "香菇",
+"en": "shiitake",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"香菇",
+"shiitake"
+]
+},
+"enoki": {
+"zh": "金针菇",
+"en": "enoki mushrooms",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"金针菇",
+"enoki"
+]
+},
+"king_oyster_mushroom": {
+"zh": "杏鲍菇",
+"en": "king oyster mushroom",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"杏鲍菇",
+"king oyster"
+]
+},
+"pork_chop": {
+"zh": "猪排",
+"en": "pork chops",
+"type": "food",
+"main": true,
+"safety_group": "pork",
+"keywords": [
+"猪排",
+"大排",
+"pork chop"
+]
+},
+"pork_trotter": {
+"zh": "猪蹄",
+"en": "pig's trotters",
+"type": "food",
+"main": true,
+"safety_group": "pork",
+"keywords": [
+"猪蹄",
+"trotter"
+]
+},
+"sweet_potato": {
+"zh": "红薯",
+"en": "sweet potato",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"红薯",
+"地瓜",
+"sweet potato"
+]
+},
+"taro": {
+"zh": "芋头",
+"en": "taro",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"芋头",
+"taro"
+]
+},
+"zucchini": {
+"zh": "西葫芦",
+"en": "courgette",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"西葫芦",
+"zucchini",
+"courgette"
+]
+},
+"shallot": {
+"zh": "红葱头",
+"en": "shallot",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"红葱头",
+"shallot"
+]
+},
+"bitter_melon": {
+"zh": "苦瓜",
+"en": "bitter melon",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"苦瓜",
+"bitter melon"
+]
+},
+"rice_noodles": {
+"zh": "河粉",
+"en": "rice noodles",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"河粉",
+"米粉",
+"米线",
+"rice noodles"
+]
+},
+"glass_noodles": {
+"zh": "粉丝",
+"en": "glass noodles",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"粉丝",
+"粉条",
+"glass noodles",
+"vermicelli"
+]
+},
+"spaghetti": {
+"zh": "意大利细面",
+"en": "spaghetti",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"spaghetti"
+]
+},
+"penne": {
+"zh": "笔管面",
+"en": "penne",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"penne"
+]
+},
+"macaroni": {
+"zh": "通心粉",
+"en": "macaroni",
+"type": "food",
+"main": true,
+"safety_group": null,
+"keywords": [
+"通心粉",
+"macaroni"
+]
+},
+"prawn": {
+"zh": "大虾",
+"en": "prawns",
+"type": "food",
+"main": true,
+"safety_group": "seafood",
+"keywords": [
+"大虾",
+"prawn",
+"prawns"
+]
+},
+"pickled_chili": {
+"zh": "泡椒",
+"en": "pickled chillies",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"泡椒"
+]
+},
+"basil": {
+"zh": "罗勒",
+"en": "basil",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"罗勒",
+"basil"
+]
+},
+"parsley": {
+"zh": "欧芹",
+"en": "parsley",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"欧芹",
+"parsley"
+]
+},
+"sesame": {
+"zh": "芝麻",
+"en": "sesame",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"芝麻",
+"sesame"
+]
+},
+"black_sesame": {
+"zh": "黑芝麻",
+"en": "black sesame",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"黑芝麻"
+]
+},
+"cardamom": {
+"zh": "小豆蔻",
+"en": "cardamom",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"cardamom"
+]
+},
+"tsaoko": {
+"zh": "草果",
+"en": "black cardamom",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"草果"
+]
+},
+"fennel_seed": {
+"zh": "小茴香",
+"en": "fennel seed",
+"type": "food",
+"main": false,
+"safety_group": null,
+"keywords": [
+"小茴香",
+"fennel"
+]
+},
+"water": {
+"zh": "水",
+"en": "water",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"水",
+"water"
+]
+},
+"stock": {
+"zh": "高汤",
+"en": "stock",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"高汤",
+"stock",
+"broth"
+]
+},
+"garlic_water": {
+"zh": "蒜水",
+"en": "garlic water",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": []
+},
+"scallion_ginger_water": {
+"zh": "葱姜水",
+"en": "scallion and ginger water",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": []
+},
+"beer": {
+"zh": "啤酒",
+"en": "beer",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"啤酒",
+"beer"
+]
+},
+"cola": {
+"zh": "可乐",
+"en": "cola",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"可乐",
+"cola",
+"coke"
+]
+},
+"cooking_wine": {
+"zh": "料酒",
+"en": "Chinese cooking wine",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"料酒",
+"cooking wine"
+]
+},
+"white_wine": {
+"zh": "白葡萄酒",
+"en": "white wine",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"white wine"
+]
+},
+"baijiu": {
+"zh": "白酒",
+"en": "Chinese white spirit",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"白酒"
+]
+},
+"mirin": {
+"zh": "味淋",
+"en": "mirin",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"mirin"
+]
+},
+"milk": {
+"zh": "牛奶",
+"en": "milk",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"牛奶",
+"milk"
+]
+},
+"cream": {
+"zh": "淡奶油",
+"en": "cream",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"奶油",
+"cream"
+]
+},
+"coconut_milk": {
+"zh": "椰奶",
+"en": "coconut milk",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"椰奶",
+"coconut"
+]
+},
+"oil": {
+"zh": "食用油",
+"en": "cooking oil",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": []
+},
+"olive_oil": {
+"zh": "橄榄油",
+"en": "olive oil",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"橄榄油",
+"olive oil"
+]
+},
+"lard": {
+"zh": "猪油",
+"en": "lard",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"猪油",
+"lard"
+]
+},
+"sesame_oil": {
+"zh": "香油",
+"en": "sesame oil",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"香油",
+"麻油",
+"sesame oil"
+]
+},
+"butter": {
+"zh": "黄油",
+"en": "butter",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"黄油",
+"butter"
+]
+},
+"chili_oil": {
+"zh": "辣椒油",
+"en": "chilli oil",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"辣椒油",
+"红油",
+"chili oil"
+]
+},
+"sichuan_pepper_oil": {
+"zh": "花椒油",
+"en": "Sichuan pepper oil",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"花椒油"
+]
+},
+"salt": {
+"zh": "盐",
+"en": "salt",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": []
+},
+"sugar": {
+"zh": "白糖",
+"en": "sugar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"糖",
+"白糖",
+"sugar"
+]
+},
+"rock_sugar": {
+"zh": "冰糖",
+"en": "rock sugar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"冰糖",
+"rock sugar"
+]
+},
+"brown_sugar": {
+"zh": "红糖",
+"en": "brown sugar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"红糖",
+"brown sugar"
+]
+},
+"honey": {
+"zh": "蜂蜜",
+"en": "honey",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"蜂蜜",
+"honey"
+]
+},
+"msg": {
+"zh": "味精",
+"en": "MSG",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"味精",
+"msg"
+]
+},
+"chicken_bouillon": {
+"zh": "鸡精",
+"en": "chicken bouillon powder",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"鸡精",
+"bouillon"
+]
+},
+"black_pepper": {
+"zh": "黑胡椒粉",
+"en": "ground black pepper",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"黑胡椒",
+"black pepper"
+]
+},
+"white_pepper": {
+"zh": "白胡椒粉",
+"en": "ground white pepper",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"白胡椒",
+"white pepper"
+]
+},
+"pepper": {
+"zh": "胡椒粉",
+"en": "ground pepper",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"胡椒"
+]
+},
+"light_soy_sauce": {
+"zh": "生抽",
+"en": "light soy sauce",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"生抽",
+"酱油",
+"soy sauce",
+"soy"
+]
+},
+"steamed_fish_soy_sauce": {
+"zh": "蒸鱼豉油",
+"en": "seasoned soy sauce for fish",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"蒸鱼豉油"
+]
+},
+"dark_soy_sauce": {
+"zh": "老抽",
+"en": "dark soy sauce",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"老抽",
+"dark soy"
+]
+},
+"oyster_sauce": {
+"zh": "蚝油",
+"en": "oyster sauce",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"蚝油",
+"oyster sauce"
+]
+},
+"doubanjiang": {
+"zh": "豆瓣酱",
+"en": "chilli bean paste",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"豆瓣酱",
+"豆瓣",
+"bean paste"
+]
+},
+"sesame_paste": {
+"zh": "芝麻酱",
+"en": "sesame paste",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"芝麻酱",
+"麻酱",
+"tahini"
+]
+},
+"tomato_ketchup": {
+"zh": "番茄酱",
+"en": "ketchup",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"番茄酱",
+"ketchup"
+]
+},
+"garlic_sauce": {
+"zh": "蒜蓉酱",
+"en": "garlic sauce",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"蒜蓉酱"
+]
+},
+"mustard": {
+"zh": "芥末",
+"en": "mustard",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"芥末",
+"mustard",
+"wasabi"
+]
+},
+"black_vinegar": {
+"zh": "陈醋",
+"en": "black vinegar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"陈醋",
+"香醋",
+"黑醋"
+]
+},
+"rice_vinegar": {
+"zh": "醋",
+"en": "vinegar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"醋",
+"vinegar"
+]
+},
+"white_vinegar": {
+"zh": "白醋",
+"en": "white vinegar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"白醋"
+]
+},
+"lemon_juice": {
+"zh": "柠檬汁",
+"en": "lemon juice",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"柠檬",
+"lemon"
+]
+},
+"canned_tomato": {
+"zh": "番茄罐头",
+"en": "tinned tomatoes",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"番茄罐头",
+"canned tomato",
+"tinned tomato"
+]
+},
+"tomato_sauce": {
+"zh": "意面番茄酱",
+"en": "tomato pasta sauce",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"pasta sauce",
+"marinara"
+]
+},
+"tomato_paste": {
+"zh": "番茄膏",
+"en": "tomato paste",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"番茄膏",
+"tomato paste"
+]
+},
+"balsamic_vinegar": {
+"zh": "意大利黑醋",
+"en": "balsamic vinegar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"balsamic"
+]
+},
+"red_wine_vinegar": {
+"zh": "红酒醋",
+"en": "red wine vinegar",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": []
+},
+"worcestershire_sauce": {
+"zh": "辣酱油",
+"en": "Worcestershire sauce",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"worcestershire"
+]
+},
+"starch": {
+"zh": "淀粉",
+"en": "starch",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"淀粉",
+"生粉",
+"starch",
+"cornstarch"
+]
+},
+"sweet_potato_starch": {
+"zh": "地瓜粉",
+"en": "sweet potato starch",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"地瓜粉"
+]
+},
+"flour": {
+"zh": "面粉",
+"en": "flour",
+"type": "seasoning",
+"main": false,
+"safety_group": null,
+"keywords": [
+"面粉",
+"flour"
+]
+}
+}

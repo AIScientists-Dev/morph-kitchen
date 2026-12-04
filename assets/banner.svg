@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" font-family="'IBM Plex Sans', 'PingFang SC', 'Noto Sans CJK SC', Helvetica, Arial, sans-serif">
+  <rect x="3" y="3" width="1194" height="354" rx="18" fill="#f6f4ee" stroke="#e4e1d8" stroke-width="2"/>
+  <rect x="3" y="3" width="12" height="354" rx="6" fill="#2f8f57"/>
+
+  <text x="64" y="104" font-size="56" font-weight="700" fill="#1c1a15">Morph Kitchen <tspan fill="#6b665a" font-weight="500">· 魔幻厨房</tspan></text>
+  <text x="66" y="148" font-size="24" fill="#57534b">A 10 MB open model that writes a step-by-step cooking script from what you have,</text>
+  <text x="66" y="180" font-size="24" fill="#57534b">and open 3D food pieces that change as they cook.</text>
+
+  <!-- what you have -->
+  <rect x="64" y="216" width="300" height="104" rx="14" fill="#efece4" stroke="#dcd7cb"/>
+  <text x="88" y="246" font-size="14" letter-spacing="3" font-family="ui-monospace, Menlo, monospace" fill="#6b665a">WHAT YOU HAVE</text>
+  <circle cx="104" cy="288" r="17" fill="#d8402a"/><circle cx="110" cy="279" r="4" fill="#4f8a3a"/>
+  <ellipse cx="152" cy="290" rx="15" ry="19" fill="#f4ecd8" stroke="#d9cfb6"/>
+  <rect x="182" y="276" width="34" height="26" rx="6" fill="#efe4c8" stroke="#d9cfb6"/>
+  <text x="232" y="296" font-size="20" fill="#1c1a15">20 min</text>
+
+  <text x="378" y="282" font-size="40" fill="#2f8f57">&#8594;</text>
+
+  <!-- the script -->
+  <rect x="432" y="216" width="320" height="104" rx="14" fill="#eaf3ee" stroke="#bfe0cd"/>
+  <text x="456" y="246" font-size="14" letter-spacing="3" font-family="ui-monospace, Menlo, monospace" fill="#2f8f57">A COOKING SCRIPT</text>
+  <text x="456" y="274" font-size="15" font-family="ui-monospace, Menlo, monospace" fill="#2c4a39">PAN_wok FLAME_high POUR oil</text>
+  <text x="456" y="296" font-size="15" font-family="ui-monospace, Menlo, monospace" fill="#2c4a39">ADD egg 150g · WAIT 30s …</text>
+
+  <text x="766" y="282" font-size="40" fill="#2f8f57">&#8594;</text>
+
+  <!-- the plate, and a piece going raw to burnt -->
+  <rect x="820" y="216" width="316" height="104" rx="14" fill="#efece4" stroke="#dcd7cb"/>
+  <text x="844" y="246" font-size="14" letter-spacing="3" font-family="ui-monospace, Menlo, monospace" fill="#6b665a">A PLATE IN 3D</text>
+  <ellipse cx="884" cy="292" rx="40" ry="14" fill="#fbfaf6" stroke="#d9d3c4"/>
+  <ellipse cx="884" cy="288" rx="22" ry="8" fill="#e8b23a"/><circle cx="874" cy="285" r="5" fill="#d8402a"/><circle cx="892" cy="287" r="5" fill="#d8402a"/>
+  <g font-size="11" font-family="ui-monospace, Menlo, monospace" fill="#6b665a">
+    <rect x="948" y="270" width="26" height="26" rx="6" fill="#e9a2a0"/><rect x="982" y="270" width="26" height="26" rx="6" fill="#d9b48c"/>
+    <rect x="1016" y="270" width="26" height="26" rx="6" fill="#b9763c"/><rect x="1050" y="270" width="26" height="26" rx="6" fill="#7a3d12"/><rect x="1084" y="270" width="26" height="26" rx="6" fill="#2a1d16"/>
+    <text x="948" y="312">raw</text><text x="1074" y="312">burnt</text>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+[
+ {
+  "request": "今天有点累，想吃点暖的，家里有鸡蛋和番茄，二十分钟",
+  "tags": "SERV_2 TIME_20 KIND_stir METH_dry CUI_chinese SKILL_easy TASTE_normal VES_wok HAVE I_egg I_tomato I_oil I_salt",
+  "refused": true,
+  "seconds": 15.3,
+  "usage": null,
+  "key_field_cleared": true
+ },
+ {
+  "request": "冰箱里只剩土豆和青椒，两个人吃，快一点",
+  "tags": "SERV_2 TIME_20 KIND_stir METH_dry CUI_chinese SKILL_easy TASTE_normal VES_wok HAVE I_green_pepper I_potato I_oil I_salt",
+  "refused": false,
+  "passed": true,
+  "candidates_safe": 1,
+  "candidates_passed": 1,
+  "seconds": 1.7,
+  "usage": null,
+  "key_field_cleared": true
+ },
+ {
+  "request": "有五花肉，想吃红烧的，时间不赶",
+  "tags": "SERV_2 TIME_90 KIND_braise METH_wet CUI_chinese SKILL_easy TASTE_normal VES_wok VES_claypot HAVE I_pork_belly I_water I_oil I_salt I_light_soy_sauce",
+  "refused": false,
+  "passed": true,
+  "candidates_safe": 2,
+  "candidates_passed": 1,
+  "seconds": 2.1,
+  "usage": null,
+  "key_field_cleared": true
+ },
+ {
+  "request": "有面条和青菜，煮一碗热汤面，一个人",
+  "tags": "SERV_1 TIME_30 KIND_other METH_wet CUI_chinese SKILL_easy TASTE_normal VES_wok VES_saucepan HAVE I_bok_choy I_noodles I_water I_oil I_salt",
+  "refused": false,
+  "passed": false,
+  "candidates_safe": 2,
+  "candidates_passed": 0,
+  "seconds": 2.3,
+  "usage": null,
+  "key_field_cleared": true
+ },
+ {
+  "request": "Beef and broccoli stir-fry, not too salty, for two",
+  "tags": "SERV_2 TIME_30 KIND_stir METH_dry CUI_chinese SKILL_easy TASTE_light VES_wok HAVE I_beef I_broccoli I_oil I_salt",
+  "refused": false,
+  "passed": true,
+  "candidates_safe": 7,
+  "candidates_passed": 1,
+  "seconds": 1.6,
+  "usage": null,
+  "key_field_cleared": true
+ },
+ {
+  "request": "Steamed fish with ginger and scallion",
+  "tags": "SERV_2 TIME_30 KIND_steam METH_steam CUI_chinese SKILL_easy TASTE_normal VES_wok VES_steamer HAVE I_fish I_scallion I_ginger I_water I_oil I_salt",
+  "refused": false,
+  "passed": true,
+  "candidates_safe": 4,
+  "candidates_passed": 4,
+  "seconds": 6.9,
+  "usage": null,
+  "key_field_cleared": true
+ },
+ {
+  "request": "I have salmon and asparagus, 30 minutes",
+  "tags": "SERV_2 TIME_30 KIND_stir METH_dry CUI_chinese SKILL_easy TASTE_normal VES_wok HAVE I_fish_fillet I_garlic_scape I_oil I_salt",
+  "refused": false,
+  "passed": true,
+  "candidates_safe": 1,
+  "candidates_passed": 1,
+  "seconds": 7.3,
+  "usage": null,
+  "key_field_cleared": true
+ }
+]

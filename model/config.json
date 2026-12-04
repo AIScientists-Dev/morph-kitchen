@@ -1,0 +1,18 @@
+{
+  "name": "Morph Kitchen dish model, small",
+  "version": "0.1.0",
+  "architecture": "decoder-only transformer, learned positions, pre-norm, tied input/output embeddings",
+  "parameters": 10231680,
+  "layers": 8,
+  "heads": 8,
+  "width": 320,
+  "vocab_size": 428,
+  "context": 720,
+  "files": { "fp32": "dish-small.onnx", "int8": "dish-small.int8.onnx" },
+  "onnx_io": {
+    "inputs": { "token": "int64 [1,1]", "keys": "float32 [8,1,8,S,40]", "values": "float32 [8,1,8,S,40]" },
+    "outputs": { "logits": "float32 [1,428]", "keys_out": "float32 [8,1,8,S+1,40]", "values_out": "float32 [8,1,8,S+1,40]" },
+    "note": "one token per call; start with S=0 (empty cache) and feed the returned cache back in"
+  },
+  "recommended_decoding": { "temperature": 0.5, "constraints": ["cover", "time", "meth"], "samples": 16 }
+}

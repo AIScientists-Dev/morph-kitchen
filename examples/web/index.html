@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morph Kitchen demo</title>
+<meta name="description" content="Tell a 10 MB cooking model what you have at home; it writes a step-by-step recipe in your browser and draws the plate in 3D.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #ece9e0; --ink: #1c1a15; --muted: #6b665a; --line: #d3cdbf; --accent: #2f8f57; --warn: #b5652a;
+    --sans: 'IBM Plex Sans', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', system-ui, sans-serif; --mono: 'IBM Plex Mono', 'PingFang SC', 'Noto Sans CJK SC', ui-monospace, monospace; }
+  * { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 var(--sans); }
+  header { padding: 14px 20px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font: 500 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  footer { padding: 16px 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); max-width: 1180px; margin: 24px auto 0; } footer p { margin: 4px 0; } a { color: var(--accent); }
+  main { max-width: 1180px; margin: 0 auto; padding: 20px; }
+  .ask { display: grid; gap: 10px; max-width: 760px; }
+  textarea, input { font: inherit; width: 100%; padding: 10px 12px; border: 1px solid var(--line); background: #f6f4ee; color: var(--ink); }
+  label { font: 500 12px var(--mono); letter-spacing: .04em; color: var(--muted); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  button { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; background: var(--ink); color: var(--bg); border: 0; padding: 11px 16px; cursor: pointer; }
+  button.secondary { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  button:disabled { opacity: .5; cursor: wait; }
+  .note { color: var(--muted); font-size: 13px; }
+  .out { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(280px, 1fr); gap: 24px; margin-top: 24px; }
+  #view { width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--line); background: #e9e3d6; }
+  h2 { font-size: 19px; margin: 0 0 4px; } ol { padding-left: 20px; } li { margin: 5px 0; }
+  .warn { border-left: 3px solid var(--warn); padding: 8px 12px; background: #f3e9da; margin: 12px 0; font-size: 14px; }
+  .tags { font: 12px/1.5 var(--mono); color: var(--muted); word-break: break-word; }
+  @media (max-width: 760px) { .out { grid-template-columns: 1fr; } main { padding: 16px; } }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+</head>
+<body>
+<header><span>Morph Kitchen · 魔幻厨房</span><span id="state">loading the model…</span></header>
+<main>
+  <div class="ask">
+    <label for="req">你想吃什么？家里有什么？有多少时间？ / What would you like, what do you have, how much time?</label>
+    <textarea id="req" rows="3">今天有点累，想吃点暖的，家里有鸡蛋和番茄，二十分钟</textarea>
+    <label for="key">Language model key, optional (the reference adapter calls the Anthropic API)</label>
+    <input id="key" type="password" autocomplete="off" placeholder="Leave empty to read the request by keywords. A key stays in this page's memory and goes only to the provider.">
+    <div class="row"><button id="go" disabled>Cook / 做菜</button><span class="note">Everything else runs on this device: the 10 MB model, the checks, the plate.</span></div>
+  </div>
+  <div class="out" id="out" hidden>
+    <div><div id="view"></div><div class="row" style="margin-top:10px"><button id="glb" class="secondary">Download .glb</button><span id="info" class="note"></span></div></div>
+    <section id="recipe"></section>
+  </div>
+</main>
+<footer>
+  <p>This demo shows what a small model can do on its own, and it gets things wrong. To play the full kitchen, with the real simulator checking your cooking, go to <a id="mc" href="#">Morph Class</a>.
+  这里只是一个小模型自己能做到的样子，会出错。想在完整的厨房里动手做、由真正的模拟器检查你的每一步，请去 <a id="mc2" href="#">Morph Class</a>。</p>
+  <p>If this helped you cook or build something, a star on the <span id="repo">morph-kitchen</span> repository helps other people find it. 如果它对你有用，给仓库点个星，能让更多人看到。</p>
+</footer>
+<script type="module">
+import { DishKit, anthropicLLM, verify } from '../../js/dishkit.js';
+import { mountViewer } from '../../viewer/plate.js';
+import { MORPH_CLASS } from '../../js/site.js';
+const $ = (id) => document.getElementById(id), esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+$('mc').href = $('mc2').href = MORPH_CLASS;
+let kit = null, viewer = null;
+DishKit.load({ base: '../../', int8: true }).then((k) => { kit = k; $('state').textContent = 'model ready'; $('go').disabled = false; window.KIT_READY = true; })
+  .catch((e) => { $('state').textContent = 'could not load the model: ' + e.message; window.KIT_READY = 'error'; });
+
+async function cook(request, { n = 8, seed } = {}) {
+  $('req').value = request;
+  const zh = /[一-鿿]/.test(request), lang = zh ? 'zh' : 'en', key = $('key').value.trim(), t0 = performance.now();
+  $('go').disabled = true; $('state').textContent = key ? 'reading the request…' : 'reading the request by keywords…';
+  let llm = null; if (key) llm = anthropicLLM(key);
+  let tags; try { tags = await kit.requestToTags(request, llm); } catch (e) { $('state').textContent = 'the language model call failed; using keywords instead'; tags = kit.keywordTags(request); }
+  $('key').value = '';      // the key is not kept after the call
+  const toks = kit.tagsToTokens(tags); $('state').textContent = `writing ${n} versions…`;
+  const scripts = await kit.generate(toks, { n, seed }); $('state').textContent = 'checking…';
+  const pick = await kit.choose(toks, scripts), ok = pick.candidates.filter((c) => c.passed).length, safe = pick.candidates.filter((c) => c.safe).length;
+  const swaps = tags.substitutions.map((s) => `${esc(s.asked)} → ${esc(kit.name(s.used, lang))}（${esc(s.why)}）`).concat(tags.left_out.map((x) => (zh ? '没法用：' : 'left out: ') + esc(x)));
+  $('out').hidden = false; if (viewer) { viewer.dispose(); viewer = null; }
+  if (pick.refused) {
+    $('recipe').innerHTML = `<h2>${esc(request)}</h2><div class="warn">${zh ? '没有找到安全的做法，所以这次不给菜谱。' : 'No safe version was found, so there is no recipe this time.'}<br>${pick.problems.slice(0, 4).map((p) => esc(zh ? p[0] : p[1])).join('<br>')}</div><p>${zh ? '可以试试：多给一些时间、少放几样食材，或者换一种做法。' : 'You could try more time, fewer ingredients, or another kind of dish.'}</p>`;
+    $('view').innerHTML = ''; $('state').textContent = 'no safe version'; $('go').disabled = false;
+    return { tags: toks, refused: true, seconds: (performance.now() - t0) / 1000, usage: llm ? llm.usage : null };
+  }
+  const r = kit.toRecipe(pick.script, lang), v = await verify(pick.script, toks);
+  $('recipe').innerHTML = `<h2>${esc(request)}</h2><p class="note">${esc(r.method)} · ${zh ? '约' : 'about'} ${esc(r.total_time)} · ${zh ? `写了 ${scripts.length} 份，${safe} 份通过安全检查，${ok} 份通过全部检查` : `${scripts.length} versions, ${safe} passed the safety checks, ${ok} passed every check`}</p>`
+    + (swaps.length ? `<div class="warn">${zh ? '替换：' : 'Swapped: '}${swaps.join('；')}</div>` : '')
+    + (!pick.passed ? `<div class="warn">${zh ? '这一份通过了安全检查，但没通过全部检查：' : 'This one passed the safety checks but not every check:'} ${pick.problems.map((p) => esc(zh ? p[0] : p[1])).join('；')}</div>` : '')
+    + `<ul>${r.ingredients.map(([nm, a]) => `<li>${esc(nm)} ${esc(a)}</li>`).join('')}</ul><ol>${r.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>`
+    + `<p class="warn">${zh ? '这是模型写的做法，可能有错。肉、蛋、豆角一定要熟透再吃；小朋友请和大人一起做。' : 'A model wrote this and it can be wrong. Cook meat, eggs and beans all the way through; children should cook with an adult.'}</p>`
+    + `<p class="tags">${esc(toks.join(' '))}<br>${esc(v.message)}</p>`;
+  viewer = await mountViewer($('view'), { tags: toks, script: pick.script, outcome: pick.outcome });
+  $('info').textContent = viewer.layout.skipped.length ? (zh ? '没画出来：' : 'not drawn: ') + viewer.layout.skipped.join(', ') : '';
+  $('state').textContent = `done in ${((performance.now() - t0) / 1000).toFixed(1)} s`; $('go').disabled = false;
+  return { tags: toks, refused: false, passed: pick.passed, candidates_safe: safe, candidates_passed: ok, seconds: (performance.now() - t0) / 1000, usage: llm ? llm.usage : null, script: pick.script, outcome: pick.outcome };
+}
+$('go').onclick = () => cook($('req').value);
+$('glb').onclick = async () => { if (!viewer) return; const b = await viewer.exportGLB(), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'plate.glb'; a.click(); };
+window.cook = cook; window.getViewer = () => viewer;
+</script>
+</body>
+</html>

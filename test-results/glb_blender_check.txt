@@ -1,0 +1,1 @@
+GLB_OK objects=106 meshes=53 polygons=14460 materials=53 images=52

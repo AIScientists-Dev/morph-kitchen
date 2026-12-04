@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morph Kitchen plate viewer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #ece9e0; --ink: #1c1a15; --muted: #6b665a; --line: #d3cdbf; --accent: #2f8f57;
+    --sans: 'IBM Plex Sans', 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', system-ui, sans-serif; --mono: 'IBM Plex Mono', 'PingFang SC', 'Noto Sans CJK SC', ui-monospace, monospace; }
+  * { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.6 var(--sans); }
+  header { padding: 14px 20px; border-bottom: 1px solid var(--line); font: 500 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  footer { padding: 14px 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); } a { color: var(--accent); }
+  main { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(280px, 1fr); gap: 20px; padding: 20px; max-width: 1200px; margin: 0 auto; }
+  #view { width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--line); background: #e9e3d6; }
+  h1 { font-size: 20px; margin: 0 0 6px; } .muted { color: var(--muted); } ol { padding-left: 20px; } li { margin: 4px 0; }
+  button { font: 500 12px var(--mono); text-transform: uppercase; letter-spacing: .06em; background: var(--ink); color: var(--bg); border: 0; padding: 10px 14px; cursor: pointer; margin-top: 10px; }
+  .warn { border-left: 3px solid #b5652a; padding: 6px 10px; background: #f3e9da; margin: 10px 0; font-size: 14px; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; padding: 16px; } }
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }</script>
+</head>
+<body>
+<header>Morph Kitchen · 魔幻厨房 · plate viewer</header>
+<main>
+  <div><div id="view"></div><button id="glb">Download .glb</button> <span id="status" class="muted"></span></div>
+  <section id="recipe"><p class="muted">Open this page with <code>?plate=path/to/dish.plate.json</code> (written by examples/cook.py).</p></section>
+</main>
+<footer>The plate is drawn from the recipe and the model's own guess of how it turns out. To cook in the full kitchen, with the real simulator checking each step, visit <a id="mc" href="#">Morph Class</a>.</footer>
+<script type="module">
+import { mountViewer } from './plate.js';
+import { MORPH_CLASS } from '../js/site.js';
+document.getElementById('mc').href = MORPH_CLASS;
+const q = new URLSearchParams(location.search), url = q.get('plate'), pieces = q.get('pieces') || '../library/';
+const esc = (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+async function show(dish) {
+  const zh = (dish.lang || 'zh') === 'zh', r = dish.recipe, rec = document.getElementById('recipe');
+  if (dish.refused || !dish.script) {
+    rec.innerHTML = `<h1>${esc(dish.request || '')}</h1><div class="warn">${zh ? '没有找到安全的做法，所以这次没有菜谱。' : 'No safe version was found, so there is no recipe this time.'}<br>${(dish.problems || []).slice(0, 4).map((p) => esc(zh ? p[0] : p[1])).join('<br>')}</div>`;
+    document.getElementById('view').innerHTML = ''; window.READY = true; return;
+  }
+  if (r) rec.innerHTML = `<h1>${esc(dish.request || '')}</h1><p class="muted">${esc(r.method)} · ${esc(r.total_time)}</p>`
+    + (dish.passed === false ? `<div class="warn">${zh ? '这一份通过了安全检查，但没通过全部检查：' : 'This one passed the safety checks but not every check:'} ${(dish.problems || []).map((p) => esc(zh ? p[0] : p[1])).join('；')}</div>` : '')
+    + `<ul>${r.ingredients.map(([n, a]) => `<li>${esc(n)} ${esc(a)}</li>`).join('')}</ul><ol>${r.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>`
+    + `<p class="warn">${zh ? '这是模型写的做法，可能有错。肉、蛋、豆角一定要熟透再吃；小朋友请和大人一起做。' : 'A model wrote this and it can be wrong. Cook meat, eggs and beans all the way through; children should cook with an adult.'}</p>`;
+  const v = await mountViewer(document.getElementById('view'), dish, { pieces: new URL(pieces, location.href).href });
+  window.VIEWER = v; document.getElementById('status').textContent = v.layout.skipped.length ? 'not drawn: ' + v.layout.skipped.join(', ') : '';
+  document.getElementById('glb').onclick = async () => { const b = await v.exportGLB(), a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'plate.glb'; a.click(); };
+  window.READY = true;
+}
+if (window.DISH) show(window.DISH); else if (url) fetch(url).then((r) => r.json()).then(show).catch((e) => { document.getElementById('status').textContent = String(e); window.READY = 'error'; });
+window.showDish = show;
+</script>
+</body>
+</html>

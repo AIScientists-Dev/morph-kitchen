@@ -1,0 +1,5 @@
+# the model, the choice, the recipe (CPU only)
+numpy>=1.26
+onnxruntime>=1.17
+# optional: the reference adapter that reads requests with the Anthropic API
+anthropic>=2.0
